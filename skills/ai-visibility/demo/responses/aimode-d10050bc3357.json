@@ -1,0 +1,207 @@
+{
+ "textBlocks": [
+  {
+   "type": "paragraph",
+   "snippet": "I recommend Plausible Analytics for most content sites and marketing pages because it provides clean, instant insights without slowing down your site or requiring annoying cookie banners.⁠Plausible Analytics +1",
+   "snippetHighlightedWords": [
+    "Plausible Analytics"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "snippet": "However, if you are building a web app or SaaS product, I would choose PostHog because it bundles web traffic with product analytics, heatmaps, and session replays under one roof.⁠Growth Method +1",
+   "snippetHighlightedWords": [
+    "PostHog"
+   ]
+  },
+  {
+   "type": "heading",
+   "snippet": "Top Recommendations by Use Case"
+  },
+  {
+   "type": "list",
+   "list": [
+    {
+     "snippet": "Best for: Blogs, content websites, and privacy-focused marketing sites.",
+     "snippetHighlightedWords": [
+      "Best for:"
+     ]
+    },
+    {
+     "snippet": "Why it wins: Features a tiny script (~2.5KB) that won't hurt page speed, an intuitive single-page dashboard, and cookieless tracking that avoids GDPR/CCPA consent banners.",
+     "snippetHighlightedWords": [
+      "Why it wins:"
+     ]
+    },
+    {
+     "snippet": "Trade-off: Paid only (starts around $9/month) and lacks deep user-journey tracking or native ad-network attribution.",
+     "snippetHighlightedWords": [
+      "Trade-off:"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "list": [
+    {
+     "snippet": "Best for: SaaS products, web apps, and B2B teams.",
+     "snippetHighlightedWords": [
+      "Best for:"
+     ]
+    },
+    {
+     "snippet": "Why it wins: Combines standard traffic metrics with event autocapture, session replays, heatmaps, and A/B testing on a generous free tier.",
+     "snippetHighlightedWords": [
+      "Why it wins:"
+     ]
+    },
+    {
+     "snippet": "Trade-off: Heavier to set up than basic traffic trackers, and usage-based pricing can scale quickly if you track high event volumes.",
+     "snippetHighlightedWords": [
+      "Trade-off:"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "list": [
+    {
+     "snippet": "Best for: Paid ad campaigns and teams already inside the Google ecosystem.",
+     "snippetHighlightedWords": [
+      "Best for:"
+     ]
+    },
+    {
+     "snippet": "Why it wins: Completely free with unmatched integration into Google Ads, Google Search Console, and BigQuery.",
+     "snippetHighlightedWords": [
+      "Why it wins:"
+     ]
+    },
+    {
+     "snippet": "Trade-off: Steep learning curve, a cluttered interface, and heavy reliance on cookies that require consent management.",
+     "snippetHighlightedWords": [
+      "Trade-off:"
+     ],
+     "referenceIndexes": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "list": [
+    {
+     "snippet": "Best for: Understanding user behavior and UX bottlenecks on a zero-dollar budget.",
+     "snippetHighlightedWords": [
+      "Best for:"
+     ]
+    },
+    {
+     "snippet": "Why it wins: Forever free with unlimited heatmaps and session recordings so you can watch how real visitors interact with your pages.",
+     "snippetHighlightedWords": [
+      "Why it wins:"
+     ]
+    },
+    {
+     "snippet": "Trade-off: Not a standalone traffic or acquisition tool—it works best paired alongside Plausible or GA4.",
+     "snippetHighlightedWords": [
+      "Trade-off:"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "snippet": "Side-by-Side Comparison"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Tool",
+     "Starting Price",
+     "Cookie Banner Needed?",
+     "Primary Strength"
+    ],
+    [
+     "Plausible",
+     "~$9/month",
+     "No",
+     "Simplicity, speed, and privacy"
+    ],
+    [
+     "PostHog",
+     "Free tier (usage-based)",
+     "Optional (cookieless mode available)",
+     "All-in-one product & web suite"
+    ],
+    [
+     "Google Analytics 4",
+     "Free",
+     "Yes",
+     "Ad attribution & SEO integration"
+    ],
+    [
+     "Microsoft Clarity",
+     "Free",
+     "Yes",
+     "Free heatmaps & session replays"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "snippet": "If you tell me:"
+  },
+  {
+   "type": "list",
+   "list": [
+    {
+     "snippet": "Type of site (blog, e-commerce store, SaaS app, portfolio)",
+     "snippetHighlightedWords": [
+      "Type of site"
+     ]
+    },
+    {
+     "snippet": "Monthly traffic volume",
+     "snippetHighlightedWords": [
+      "Monthly traffic volume"
+     ]
+    },
+    {
+     "snippet": "Top priority (privacy compliance, Google Ads tracking, or UX heatmaps)",
+     "snippetHighlightedWords": [
+      "Top priority"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "snippet": "I can narrow this down to a single setup for your exact stack."
+  }
+ ],
+ "references": [
+  {
+   "index": 0,
+   "title": "11 Best Digital Analytics Tools (Full Demo & Comparison)",
+   "link": "https://www.youtube.com/watch?v=5rw665A3mHE&t=270",
+   "source": "YouTube·Business Solution"
+  },
+  {
+   "index": 1,
+   "title": "Top 4 free analytics tools for no code apps & websites ...",
+   "link": "https://www.youtube.com/watch?v=G4uAehqQ4M8",
+   "source": "YouTube·No Code MBA"
+  },
+  {
+   "index": 2,
+   "title": "Analytics Tools & Solutions for Your Business - Google Analytics",
+   "link": "https://marketingplatform.google.com/about/analytics/",
+   "source": "Google"
+  }
+ ]
+}

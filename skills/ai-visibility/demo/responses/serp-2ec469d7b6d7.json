@@ -1,0 +1,253 @@
+{
+ "organicResults": [
+  {
+   "position": 1,
+   "title": "10 Best Web Analytics Tools to Use in 2026 (Free & Paid)",
+   "link": "https://wpmailsmtp.com/best-web-analytics-tools/"
+  },
+  {
+   "position": 2,
+   "title": "What do you use for Web Analytics? : r/webdev",
+   "link": "https://www.reddit.com/r/webdev/comments/1lvjgrx/what_do_you_use_for_web_analytics/"
+  },
+  {
+   "position": 3,
+   "title": "11 Best Web Analytics Tools for Your Website in 2026",
+   "link": "https://www.seedprod.com/best-web-analytics-tools/"
+  },
+  {
+   "position": 4,
+   "title": "The 12+ Best Web Analytics Tools to Improve Your Site",
+   "link": "https://contentsquare.com/guides/web-analytics/tools/"
+  },
+  {
+   "position": 5,
+   "title": "Analytics Tools & Solutions for Your Business",
+   "link": "https://marketingplatform.google.com/about/analytics/"
+  },
+  {
+   "position": 6,
+   "title": "10 Best Website Analytics Tools for Visitor Stats in 2026",
+   "link": "https://thecxlead.com/tools/best-website-analytics-tools/"
+  },
+  {
+   "position": 7,
+   "title": "9 Types of Web Analytics Tools—And How to Know Which ...",
+   "link": "https://www.parse.ly/web-analytics-software-tools/"
+  },
+  {
+   "position": 8,
+   "title": "15 best web analytics services for behavioral data insights",
+   "link": "https://www.fullstory.com/blog/website-analytics-tools/"
+  }
+ ],
+ "relatedQuestions": [
+  {
+   "question": "What are the best website analytics tools?"
+  },
+  {
+   "question": "Is Google Analytics still free?"
+  },
+  {
+   "question": "What are the top 5 data analytics tools?"
+  },
+  {
+   "question": "What is the most commonly used website analytics platform?"
+  }
+ ],
+ "relatedSearches": [
+  {
+   "query": "What is the best website analytics tool reddit"
+  },
+  {
+   "query": "What is the best website analytics tool free"
+  },
+  {
+   "query": "What is the best website analytics tool for business"
+  },
+  {
+   "query": "Google Analytics"
+  },
+  {
+   "query": "Google Analytics tools"
+  },
+  {
+   "query": "What is the best website analytics tool 2022"
+  },
+  {
+   "query": "Top 10 web analytics tools"
+  },
+  {
+   "query": "Web analytics tools list"
+  }
+ ],
+ "aiOverview": {
+  "textBlocks": [
+   {
+    "type": "paragraph",
+    "snippet": "The best website analytics tools depend on what you're trying to measure—Google Analytics 4 is the most common all-around free default, while tools like Plausible, Mixpanel, Microsoft Clarity, and Matomo shine for specific jobs like privacy, product funnels, or heatmaps.⁠Leadfeeder +2",
+    "snippetHighlightedWords": [
+     "Google Analytics 4"
+    ],
+    "referenceIndexes": [
+     0,
+     1
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "All-Around & Enterprise Traffic Analytics"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "Google Analytics 4 (GA4): Free baseline tracking for sessions, traffic sources, landing pages, and conversions. Good starting point, though the interface can feel heavy. ⁠Leadfeeder +2",
+      "referenceIndexes": [
+       0,
+       2
+      ]
+     },
+     {
+      "snippet": "Adobe Analytics : Heavyweight enterprise suite for large teams with complex cross-channel reporting needs. ⁠Parse.ly +1",
+      "referenceIndexes": [
+       1,
+       0
+      ]
+     },
+     {
+      "snippet": "Matomo : Strong option if you want data ownership, privacy controls, or self-hosting/cloud alternatives to Google.",
+      "referenceIndexes": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "Lightweight & Privacy-Focused"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "Plausible & Fathom Analytics : Clean, lightweight scripts that focus on core traffic, referrers, and top pages without overwhelming dashboards."
+     },
+     {
+      "snippet": "Cloudflare Web Analytics : Simple traffic monitoring if you already want a low-friction, lightweight setup."
+     },
+     {
+      "snippet": "Independent Analytics : Worth a look specifically if you're on WordPress and want built-in reporting without leaving your dashboard. ⁠Leadfeeder +1",
+      "referenceIndexes": [
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "Product & Event Analytics"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "Mixpanel & Amplitude: Built around user actions, funnels, retention, and product flows rather than just pageviews."
+     },
+     {
+      "snippet": "PostHog : Popular for teams combining event tracking with product analytics workflows. ⁠Leadfeeder +1",
+      "referenceIndexes": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "Heatmaps, Session Recordings & UX"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "Microsoft Clarity & Contentsquare (formerly Hotjar): Show where people click, scroll, and get stuck on individual pages. ⁠Leadfeeder +1",
+      "referenceIndexes": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "Search & B2B Complements"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "Google Search Console & Semrush / Ahrefs : Not full on-site behavior trackers on their own, but essential alongside analytics for queries, impressions, rankings, and backlinks. ⁠Leadfeeder +2",
+      "referenceIndexes": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "snippet": "Leadfeeder : Useful for B2B sites that care more about which companies visited than anonymous pageview counts.",
+      "referenceIndexes": [
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "For a full side-by-side breakdown of categories and pricing considerations, see the Leadfeeder 12 Web Analytics Tools Compared guide.⁠Leadfeeder",
+    "referenceIndexes": [
+     0
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "To narrow this down to 1–2 picks, tell me your:"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "Site type (blog, ecommerce, SaaS app, B2B lead gen)"
+     },
+     {
+      "snippet": "Budget (free only vs. paid)"
+     },
+     {
+      "snippet": "Main goal (SEO/traffic, conversions, privacy, UX recordings)"
+     }
+    ]
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "12 Web Analytics Tools Compared: Free Plans, Prices (2026)",
+    "link": "https://www.leadfeeder.com/blog/marketing-analytics/website-analytics-tools/",
+    "source": "Leadfeeder"
+   },
+   {
+    "index": 1,
+    "title": "9 Types of Web Analytics Tools—And How to Know Which Ones You Really Need | Parse.ly",
+    "link": "https://www.parse.ly/web-analytics-software-tools/",
+    "source": "Parse.ly"
+   },
+   {
+    "index": 2,
+    "title": "3 Best Tools for Website Analytics",
+    "link": "https://www.youtube.com/shorts/RERRKcUaHQw",
+    "source": "YouTube"
+   }
+  ]
+ }
+}

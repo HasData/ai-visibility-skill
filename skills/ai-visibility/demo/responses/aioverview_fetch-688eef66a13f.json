@@ -1,0 +1,102 @@
+{
+ "aiOverview": {
+  "textBlocks": [
+   {
+    "type": "paragraph",
+    "snippet": "Google Analytics 4 (GA4) is the best default recommendation for most websites because it's free, covers cross-device and cross-app journeys, and connects directly to Google's ad and search stack via the Google Analytics Overview.⁠Google",
+    "snippetHighlightedWords": [
+     "Google Analytics 4 (GA4)"
+    ],
+    "referenceIndexes": [
+     0
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "Depending on what matters most to the site, a few alternatives usually beat it in specific lanes:"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "Best all-around / marketing ROI: GA4 — Strongest fit if you run Google Ads, want attribution across sites and apps, or need broad lifecycle reporting at zero software cost.",
+      "referenceIndexes": [
+       0
+      ]
+     },
+     {
+      "snippet": "Best for privacy & ownership: Matomo (or lightweight privacy-first tools like Plausible, Fathom, or Umami) — Better if strict data governance, self-hosting, or simpler consent setups matter more than deep Google integrations. ⁠Parse.ly +2",
+      "referenceIndexes": [
+       2,
+       1
+      ]
+     },
+     {
+      "snippet": "Best for product & funnel depth: Amplitude, Mixpanel, or PostHog — Better once the main question shifts from \"where did traffic come from?\" to retention cohorts and in-app feature paths.",
+      "referenceIndexes": [
+       2,
+       1
+      ]
+     },
+     {
+      "snippet": "Best for UX & visual diagnosis: Hotjar or Crazy Egg — Useful alongside a traffic tracker when you need heatmaps, recordings, or on-page surveys to see why pages aren't converting.",
+      "referenceIndexes": [
+       2
+      ]
+     },
+     {
+      "snippet": "Best for search visibility (not a full replacement): Google Search Console (and optionally Semrush or Ahrefs) — Essential for organic clicks, impressions, and keyword positions, which traffic trackers alone don't capture well.",
+      "referenceIndexes": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "Compare active adoption and privacy-focused trade-offs in the Web Analytics Tools Comparison.",
+    "referenceIndexes": [
+     1
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "To narrow this down to a single pick and setup, share:"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "Site type (content blog, ecommerce, SaaS, local business)"
+     },
+     {
+      "snippet": "Primary goal (paid ads ROI, SEO growth, product retention, strict privacy)"
+     },
+     {
+      "snippet": "Traffic & engineering comfort (low-maintenance plugin vs. custom events)"
+     }
+    ]
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "Analytics Tools & Solutions for Your Business - Google Analytics",
+    "link": "https://marketingplatform.google.com/about/analytics/",
+    "source": "Google"
+   },
+   {
+    "index": 1,
+    "title": "I Analyzed 10 Web Analytics Tools",
+    "link": "https://technologychecker.io/blog/web-analytics-tools",
+    "source": "TechnologyChecker.io"
+   },
+   {
+    "index": 2,
+    "title": "9 Types of Web Analytics Tools—And How to Know Which Ones You Really Need | Parse.ly",
+    "link": "https://www.parse.ly/web-analytics-software-tools/",
+    "source": "Parse.ly"
+   }
+  ]
+ }
+}

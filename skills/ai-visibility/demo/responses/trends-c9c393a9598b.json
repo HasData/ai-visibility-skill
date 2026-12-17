@@ -1,0 +1,31 @@
+{
+ "relatedQueries": {
+  "rising": [],
+  "top": [
+   {
+    "query": "best website analytics tool",
+    "value": "100",
+    "extractedValue": 100,
+    "link": "https://trends.google.com/trends/explore?q=best+website+analytics+tool&date=today+12-m&geo=US"
+   },
+   {
+    "query": "google analytics",
+    "value": "59",
+    "extractedValue": 59,
+    "link": "https://trends.google.com/trends/explore?q=google+analytics&date=today+12-m&geo=US"
+   },
+   {
+    "query": "free website analytics tool",
+    "value": "35",
+    "extractedValue": 35,
+    "link": "https://trends.google.com/trends/explore?q=free+website+analytics+tool&date=today+12-m&geo=US"
+   },
+   {
+    "query": "best seo tool",
+    "value": "8",
+    "extractedValue": 8,
+    "link": "https://trends.google.com/trends/explore?q=best+seo+tool&date=today+12-m&geo=US"
+   }
+  ]
+ }
+}

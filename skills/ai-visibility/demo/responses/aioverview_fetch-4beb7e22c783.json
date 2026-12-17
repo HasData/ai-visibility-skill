@@ -1,0 +1,113 @@
+{
+ "aiOverview": {
+  "textBlocks": [
+   {
+    "type": "paragraph",
+    "snippet": "For most small businesses, Google Analytics (GA4) is the best default choice because it’s free, tracks cross-device customer journeys, and plugs directly into Google Ads and Google Search Console. If you don't want to manage a steep learning curve—or want stricter privacy controls—pairing or swapping it with a focused alternative usually works better.⁠Google +1",
+    "snippetHighlightedWords": [
+     "Google Analytics (GA4)"
+    ],
+    "referenceIndexes": [
+     0,
+     2
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "Top options by small-business goal"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "Best overall & budget-friendly: Google Analytics — Free core platform for traffic, event tracking, conversion measurement, and ad attribution across sites and apps."
+     },
+     {
+      "snippet": "Best for privacy & ownership: — Strong fit if you want open-source/self-hosted or cloud analytics with tighter control over raw data and core KPIs like pageviews, bounce rates, and conversions."
+     },
+     {
+      "snippet": "Best for UX & \"why did they leave?\": Hotjar or Crazy Egg — Useful alongside traffic counts when you need heatmaps, feedback, or surveys to diagnose friction on booking or checkout pages."
+     },
+     {
+      "snippet": "Best for app/product-led growth: Mixpanel or Amplitude — Better suited if your \"website\" behaves like a web app and you care most about retention cohorts and user flows. ⁠Webnode +5",
+      "referenceIndexes": [
+       1,
+       0,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "What to actually track first"
+   },
+   {
+    "type": "paragraph",
+    "snippet": "Skip building dozens of dashboards on day one. Focus on the loop that ties traffic to revenue:",
+    "referenceIndexes": [
+     1
+    ]
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "Acquisition: Where visitors come from (search, referrals, ads)."
+     },
+     {
+      "snippet": "Engagement: Which pages hold attention and where people exit."
+     },
+     {
+      "snippet": "Outcomes: Completed forms, bookings, calls, or purchases—plus conversion rate. ⁠Matomo +1",
+      "referenceIndexes": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "To narrow this down to one setup, share your:"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "Business model (local service, e-commerce, SaaS/web app)"
+     },
+     {
+      "snippet": "Monthly traffic rough range"
+     },
+     {
+      "snippet": "Privacy requirements (cookie banners, regional compliance)"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "I can recommend a single tool or lean stack and the first 3–5 events to configure."
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "Analytics Tools & Solutions for Your Business - Google Analytics",
+    "link": "https://marketingplatform.google.com/about/analytics/",
+    "source": "Google"
+   },
+   {
+    "index": 1,
+    "title": "Website & Digital Analytics Tools for Small Business - Webnode",
+    "link": "https://www.webnode.com/blog/website-analytics-tools/",
+    "source": "Webnode"
+   },
+   {
+    "index": 2,
+    "title": "Google Analytics for websites",
+    "link": "https://developers.google.com/analytics/devguides/collection/ga4/web",
+    "source": "Google for Developers"
+   }
+  ]
+ }
+}

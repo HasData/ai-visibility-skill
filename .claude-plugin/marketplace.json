@@ -1,0 +1,17 @@
+{
+  "name": "hasdata-ai-visibility",
+  "description": "AI Visibility by HasData: does ChatGPT, Gemini, Google AI Mode or AI Overview name your brand, and who do they name instead.",
+  "owner": {
+    "name": "HasData",
+    "url": "https://hasdata.com"
+  },
+  "plugins": [
+    {
+      "name": "ai-visibility",
+      "source": "./",
+      "description": "Ask ChatGPT, Gemini, Google AI Mode and AI Overviews the questions your buyers ask and see whether they name your brand, at what position, who they recommend instead and which pages they cite, through HasData APIs.",
+      "version": "0.1.0",
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+ "textBlocks": [
+  {
+   "type": "paragraph",
+   "snippet": "For most small businesses, Google Analytics is the best default choice because it’s free, connects easily with Google Ads and Search Console, and covers traffic, conversions, and mobile performance in one place. That said, the right pick depends on how much setup you want to handle and what you’re actually trying to improve.⁠Google +2",
+   "referenceIndexes": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "type": "heading",
+   "snippet": "How the main options stack up"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Tool",
+     "Best for",
+     "Trade-off to watch"
+    ],
+    [
+     "Google Analytics",
+     "Tight budgets, paid search tracking, and tying site visits to Google marketing tools",
+     "Interface and event setup can feel heavy if you just want quick answers"
+    ],
+    [
+     "Behavior / UX tools (e.g., Hotjar)",
+     "Seeing why visitors drop off (clicks, scroll depth, friction) rather than just counts",
+     "Usually better as a companion to traffic stats than a full replacement"
+    ],
+    [
+     "Product analytics (e.g., Amplitude)",
+     "Web apps or SaaS teams tracking multi-step user journeys and retention",
+     "Overkill for a simple brochure or local service site"
+    ],
+    [
+     "Enterprise suites (e.g., Google Analytics 360, Adobe Analytics)",
+     "High-volume sites needing unsampled data and heavy cross-suite workflows",
+     "Cost and complexity rarely make sense for small teams"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "snippet": "A quick way to decide"
+  },
+  {
+   "type": "list",
+   "list": [
+    {
+     "snippet": "Start with one tool: Stack too many trackers and you’ll burn time reconciling numbers instead of fixing pages.",
+     "snippetHighlightedWords": [
+      "Start with one tool:"
+     ]
+    },
+    {
+     "snippet": "Anchor on 4 questions: Which pages bring inquiries, where your best visitors come from, how mobile holds up, and what single change is worth testing next.",
+     "snippetHighlightedWords": [
+      "Anchor on 4 questions:"
+     ]
+    },
+    {
+     "snippet": "Add specialists only for bottlenecks: Pair your base analytics with SEO data (like Search Console) if organic search is a main growth lever, or UX recordings if forms aren't converting.",
+     "snippetHighlightedWords": [
+      "Add specialists only for bottlenecks:"
+     ],
+     "referenceIndexes": [
+      1,
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "snippet": "To narrow this down to a concrete setup, share:"
+  },
+  {
+   "type": "list",
+   "list": [
+    {
+     "snippet": "Your business type (local service, e-commerce, SaaS)",
+     "snippetHighlightedWords": [
+      "business type"
+     ]
+    },
+    {
+     "snippet": "Monthly traffic ballpark (rough estimate is fine)",
+     "snippetHighlightedWords": [
+      "Monthly traffic"
+     ]
+    },
+    {
+     "snippet": "Your main goal (phone leads, purchases, signups)",
+     "snippetHighlightedWords": [
+      "main goal"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "snippet": "I can recommend a lean stack and the first few events or reports to track."
+  }
+ ],
+ "references": [
+  {
+   "index": 0,
+   "title": "Analytics Tools & Solutions for Your Business - Google Analytics",
+   "link": "https://marketingplatform.google.com/about/analytics/",
+   "source": "Google"
+  },
+  {
+   "index": 1,
+   "title": "Website & Digital Analytics Tools for Small Business - Webnode",
+   "link": "https://www.webnode.com/blog/website-analytics-tools/",
+   "source": "Webnode"
+  },
+  {
+   "index": 2,
+   "title": "9 Types of Web Analytics Tools—And How to Know Which Ones You Really Need | Parse.ly",
+   "link": "https://www.parse.ly/web-analytics-software-tools/",
+   "source": "Parse.ly"
+  }
+ ]
+}

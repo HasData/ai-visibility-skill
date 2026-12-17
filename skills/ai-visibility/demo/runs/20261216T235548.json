@@ -1,0 +1,1180 @@
+{
+ "brand": "Plausible",
+ "aliases": [
+  "Plausible",
+  "plausible.io"
+ ],
+ "domain": "plausible.io",
+ "competitors": [],
+ "category": "website analytics tool",
+ "prompts": [
+  "What is the best website analytics tool?",
+  "What is the best website analytics tool for a small business?",
+  "Which website analytics tool do you recommend and why?"
+ ],
+ "samples": 1,
+ "engines": [
+  "chatgpt",
+  "gemini",
+  "aimode",
+  "aioverview"
+ ],
+ "country": "us",
+ "language": "en",
+ "at": "2026-12-16T23:55:48+00:00",
+ "results": [
+  {
+   "prompt": "What is the best website analytics tool?",
+   "sample": 0,
+   "answers": {
+    "chatgpt": {
+     "error": null,
+     "text": "The **best website analytics tool for most businesses is Google Analytics 4 (GA4)**. It's free, powerful, and provides detailed insights into website traffic, visitor behavior, and conversions.\n\nHowever, the best choice depends on what you want to measure.\n\n## Top 6 Website Analytics Tools\n\n| Tool | Best For | Pricing |\n|---|---|---|\n| Google Analytics 4 | Overall website analytics | Free |\n| Microsoft Clarity | Heatmaps and visitor recordings | Free |\n| Hotjar | Understanding visitor behavior | Paid plans |\n| Matomo | Privacy-focused analytics | Free self-hosted option |\n| Plausible | Simple website traffic reports | Paid |\n| Mixpanel | User journeys and conversion funnels | Free and paid |\n\n## My Top 3 Recommendations\n\n### 1. Google Analytics 4 — Best Overall\nGoogle Analytics\n\nYou can track:\n- Total website visitors.\n- New vs. returning visitors.\n- Traffic sources (Google, Facebook, Instagram, etc.).\n- Most popular pages.\n- Visitor locations.\n- Conversion rates.\n- Purchases and revenue.\n\n### 2. Microsoft Clarity — Best for Understanding Visitors\nMicrosoft Clarity\n\nYou can:\n- Watch visitor session recordings.\n- See where visitors click.\n- Identify where visitors abandon pages.\n- View heatmaps.\n- Identify usability problems.\n\nIt's particularly useful for improving website design and conversions.\n\n### 3. Hotjar — Best for User Experience\nHotjar\n\nYou can:\n- Understand how visitors interact with pages.\n- Analyze scrolling behavior.\n- Collect visitor feedback.\n- Identify problems with website navigation.\n\n---\n\n## My Recommendation\n\nIf I were setting up analytics for a business website, I'd use:\n\n| Tool | Purpose |\n|---|---|\n| Google Analytics 4 | Traffic and conversions |\n| Microsoft Clarity | Visitor recordings and heatmaps |\n| Google Search Console | Google search performance |\n\nThese three tools complement each other and provide a comprehensive picture of website performance.\n\n### One question:\nWhat type of website are you trying to analyze?\n\n1. **Business website** – Traffic, visitors, leads, and conversions.\n2. **E-commerce website** – Visitors, shopping behavior, and sales.\n3. **Blog or content website** – Page views, readership, and engagement.\n4. **SaaS or web application** – User behavior, retention, and subscriptions.\n5. **Competitor analysis** – Estimate competitors' website traffic and performance.\n\nI can recommend the best analytics platform based on your specific requirements.",
+     "names": [
+      "Business website",
+      "E-commerce website",
+      "Blog or content website",
+      "SaaS or web application",
+      "Competitor analysis",
+      "Tool",
+      "---",
+      "Google Analytics 4",
+      "Microsoft Clarity",
+      "Hotjar",
+      "Matomo",
+      "Plausible",
+      "Mixpanel",
+      "Tool",
+      "---",
+      "Google Analytics 4",
+      "Microsoft Clarity",
+      "Google Search Console",
+      "Top 6 Website Analytics Tools",
+      "My Top 3 Recommendations",
+      "Google Analytics 4 — Best Overall",
+      "Microsoft Clarity — Best for Understanding Visitors",
+      "Hotjar — Best for User Experience",
+      "My Recommendation",
+      "One question:"
+     ],
+     "sources": [
+      {
+       "url": "https://www.itserva.com/blog/best-web-analytics-platform/",
+       "domain": "itserva.com",
+       "title": "8 Best Web Analytics Platform 2026 | itserva"
+      },
+      {
+       "url": "https://www.zigpoll.com/content/top-website-analytics-tools",
+       "domain": "zigpoll.com",
+       "title": "What Are the Top Website Analytics Tools?"
+      },
+      {
+       "url": "https://www.hymetry.com/compare/google-analytics-vs-matomo-vs-plausible/",
+       "domain": "hymetry.com",
+       "title": "Google Analytics vs Matomo vs Plausible | Hymetry"
+      },
+      {
+       "url": "https://www.itechguides.com/best/web-analytics-tools/",
+       "domain": "itechguides.com",
+       "title": "Best Web Analytics Tools in 2026: Researched & Ranked"
+      },
+      {
+       "url": "https://www.itechguides.com/best/website-analytics-software/",
+       "domain": "itechguides.com",
+       "title": "Best Website Analytics in 2026: Researched & Ranked"
+      },
+      {
+       "url": "https://www.analytics-compare.com/categories/website-analytics/",
+       "domain": "analytics-compare.com",
+       "title": "Best Website Analytics Tools & Software Compared (2026)"
+      },
+      {
+       "url": "https://adziq.com/blog/best-website-analytics-software/",
+       "domain": "adziq.com",
+       "title": "Best Website Analytics Software in 2026 | Adziq"
+      },
+      {
+       "url": "https://www.hackceleration.com/labs/best/web-analytics-tools",
+       "domain": "hackceleration.com",
+       "title": "Best Web Analytics Tools 2026: 8 Platforms Compared, Pricing | Hack'celeration"
+      },
+      {
+       "url": "https://www.hertiv.com/blog/best-website-analytics-software",
+       "domain": "hertiv.com",
+       "title": "Best Website Analytics Software: 8 Tools to Compare | Hertiv blog"
+      },
+      {
+       "url": "https://serpastra.com/blog/best-website-analytics-software",
+       "domain": "serpastra.com",
+       "title": "9 Best Website Analytics Software in 2026"
+      },
+      {
+       "url": "https://flumeanalytics.com/web-analytics-tools/",
+       "domain": "flumeanalytics.com",
+       "title": "13 Best Web Analytics Tools: GA4 Alternatives (2026)"
+      },
+      {
+       "url": "https://themarketingopsmanager.com/blog/web-analytics-software/",
+       "domain": "themarketingopsmanager.com",
+       "title": "Best Web Analytics Software in 2026: 10 Tools Compared"
+      },
+      {
+       "url": "https://analytics.google.com/",
+       "domain": "analytics.google.com",
+       "title": "Google Analytics"
+      },
+      {
+       "url": "https://clarity.microsoft.com/",
+       "domain": "clarity.microsoft.com",
+       "title": "Microsoft Clarity"
+      },
+      {
+       "url": "https://www.hotjar.com/",
+       "domain": "hotjar.com",
+       "title": "Hotjar"
+      },
+      {
+       "url": "https://marketingplatform.google.com/about/analytics/",
+       "domain": "marketingplatform.google.com",
+       "title": "Analytics Tools & Solutions for Your Business - Google Analytics"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/pdf/#page=16",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/pdf/#page=1",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/pdf/#page=6",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/pdf/#page=18",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/pdf/#page=3",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/pdf/#page=2",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://qualitynet.cms.gov/it-services/devsecops-cloud-services/matomo",
+       "domain": "qualitynet.cms.gov",
+       "title": "QualityNet Matomo"
+      },
+      {
+       "url": "https://www.cms.gov/privacy/third-party-privacy-policies",
+       "domain": "cms.gov",
+       "title": "Privacy information regarding third-party services: | CMS"
+      },
+      {
+       "url": "https://www.jmir.org/2022/4/e28291/",
+       "domain": "jmir.org",
+       "title": "Journal of Medical Internet Research - Methodological Guidelines for Systematic Assessments of Health Care Websites Using Web Analytics: Tutorial"
+      },
+      {
+       "url": "https://www.sciencedirect.com/topics/computer-science/web-analytics-tool",
+       "domain": "sciencedirect.com",
+       "title": "Web Analytics Tool - an overview | ScienceDirect Topics"
+      }
+     ],
+     "shown": true,
+     "named": true,
+     "position": 5,
+     "order": [
+      "Google Analytics",
+      "Microsoft Clarity",
+      "Hotjar",
+      "Matomo",
+      "Plausible",
+      "Mixpanel",
+      "Google Search Console"
+     ],
+     "own_site_cited": false
+    },
+    "gemini": {
+     "error": null,
+     "text": "There is no single \"best\" website analytics tool—the right pick depends on what you need to measure, your privacy requirements, and your technical stack.\n\n### Top Picks by Use Case\n\n* **Best Overall & Free Traffic Attribution — Google Analytics 4 (GA4):** The standard starting point for most websites. Its free tier tracks cross-channel traffic, conversions, and user journeys, and connects natively with Google Ads, Search Console, and BigQuery (including channel breakdowns for AI assistant referrals). The main trade-offs are a steep learning curve, data sampling at high scale, and handing visitor data to Google.\n* **Best Simple & Privacy-First — Plausible Analytics:** Lightweight, cookie-free, and focused on core metrics (top pages, referrers, conversions, and scroll depth) on a single clean dashboard without requiring cookie banners. Good if you want clarity and speed rather than deep behavioral segmentation.\n* **Best Full Ownership & Compliance Control — Matomo or Piwik PRO:** Both suit organizations with strict privacy, regulatory, or data-ownership needs. Matomo offers open-source/self-hosting options and full data ownership, while Piwik PRO provides an integrated analytics, tag, and consent suite with regional hosting options and HIPAA readiness (with a BAA).\n* **Best Product & User Behavior — Mixpanel or Amplitude:** Stronger than traditional page-view tools when your priority is post-signup retention, funnels, cohorts, and in-product actions across web and mobile apps.\n* **Best Visual UX & Friction Analysis — Microsoft Clarity or Hotjar:** Heatmaps, session replays, and rage-click/friction signals show *how* visitors interact with a layout—often paired alongside a traffic tool rather than used alone.\n* **Best Enterprise Scale — Adobe Analytics:** Built for large organizations needing deep segmentation, custom variables, and tight integration with enterprise marketing clouds.\n\n---\n\n### Quick Comparison\n\n| Tool | Best For | Pricing Model | Privacy / Setup Profile |\n| :--- | :--- | :--- | :--- |\n| **Google Analytics 4** | Broad marketing & conversion tracking | Free standard tier; paid Analytics 360 | Google-hosted; heavier setup & consent needs |\n| **Plausible Analytics** | Fast, straightforward traffic metrics | Paid subscription (trial available) | Cookie-free, EU-hosted, lightweight script |\n| **Matomo** | Data ownership & self-hosting | Free self-hosted / paid cloud | Strong privacy controls; self-host or cloud |\n| **Piwik PRO** | Regulated industries & consent workflows | Tiered / enterprise plans | Regional hosting, consent & compliance focus |\n| **Mixpanel / Amplitude** | SaaS, apps & product funnels | Free tiers up to paid growth/enterprise | Event-driven product & cohort analytics |\n| **Adobe Analytics** | Large enterprise ecosystems | Enterprise quote-based | Deep custom modeling & enterprise governance |",
+     "names": [
+      "Best Simple & Privacy-First — Plausible Analytics:",
+      "Best Product & User Behavior — Mixpanel or Amplitude:",
+      "Best Enterprise Scale — Adobe Analytics:",
+      "Google Analytics 4",
+      "Plausible Analytics",
+      "Matomo",
+      "Piwik PRO",
+      "Mixpanel / Amplitude",
+      "Adobe Analytics",
+      "Tool",
+      ":---",
+      "Google Analytics 4",
+      "Plausible Analytics",
+      "Matomo",
+      "Piwik PRO",
+      "Mixpanel / Amplitude",
+      "Adobe Analytics",
+      "Top Picks by Use Case",
+      "Quick Comparison"
+     ],
+     "sources": [
+      {
+       "url": "https://wpmailsmtp.com/best-web-analytics-tools/#:~:text=Large%20enterprises%20that%20need%20higher%20data%20limits,next%20few%20picks%20solve%20for%20exactly%20that.",
+       "domain": "wpmailsmtp.com",
+       "title": "10 Best Web Analytics Tools to Use in 2026 (Free & Paid)"
+      },
+      {
+       "url": "https://wpmailsmtp.com/best-web-analytics-tools/#:~:text=Ecommerce%20tracking%3A%20Follow%20transactions%20and%20shopping%20behavior,with%20everything%20else%20you're%20likely%20to%20use.",
+       "domain": "wpmailsmtp.com",
+       "title": "10 Best Web Analytics Tools to Use in 2026 (Free & Paid)"
+      },
+      {
+       "url": "https://wpmailsmtp.com/best-web-analytics-tools/#:~:text=The%20current%20version%2C%20GA4%2C%20replaced%20the%20old,show%20traffic%20and%20behavior%20as%20it%20happens.",
+       "domain": "wpmailsmtp.com",
+       "title": "10 Best Web Analytics Tools to Use in 2026 (Free & Paid)"
+      },
+      {
+       "url": "https://plausible.io/#:~:text=Easy%20to%20use%20and%20privacy%2Dfriendly.%20Google%20Analytics,prior%20analytics%20experience.%20Automatic%20scroll%20depth%20tracking.",
+       "domain": "plausible.io",
+       "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics"
+      },
+      {
+       "url": "https://www.axept.io/blog/6-best-web-analytics-platforms-2026-ga4-alternatives#:~:text=Piwik%20PRO%20*%20Two%20possible%20regimes%20when,full%20measurement%20if%20the%20visitor%20consents%20later.",
+       "domain": "axept.io",
+       "title": "The 6 Best Web Analytics Platforms in 2026 and the GA4 Alternatives"
+      },
+      {
+       "url": "https://www.axept.io/blog/6-best-web-analytics-platforms-2026-ga4-alternatives#:~:text=Table_title%3A%205%20Google%20Analytics%20Alternatives%20Table_content%3A%20%7C,No%20sampling%2C%20and%20data%20that%20arrives%20fast.",
+       "domain": "axept.io",
+       "title": "The 6 Best Web Analytics Platforms in 2026 and the GA4 Alternatives"
+      },
+      {
+       "url": "https://www.quantummetric.com/blog/top-10-web-analytics-tools-for-2026#:~:text=.%20Behavioral%20analytics%3A%20Session%20replay%2C%20journey%20mapping%2C,landing%20page%20friction%20impacts%20engagement%20and%20conversion.",
+       "domain": "quantummetric.com",
+       "title": "Top 10 web analytics tools for 2026. - Quantum Metric"
+      }
+     ],
+     "shown": true,
+     "named": true,
+     "position": 2,
+     "order": [
+      "Google Analytics",
+      "Plausible",
+      "Matomo",
+      "Mixpanel",
+      "Amplitude",
+      "Microsoft Clarity",
+      "Hotjar",
+      "Adobe Analytics"
+     ],
+     "own_site_cited": true
+    },
+    "aimode": {
+     "error": null,
+     "text": "If you want a reliable, free starting point, Google Analytics 4 is the default choice for most websites due to its deep integration with ad platforms and comprehensive traffic reporting. However, if you prioritize data privacy, lightweight performance, or deep user-behavior tracking, specialized tools often perform better.⁠Leadfeeder\nAll-Round Web Analytics\nGoogle Analytics 4Best for: General traffic tracking, marketing attribution, and tight integration with Google Ads and Search Console.Pricing: Free standard plan; enterprise pricing available via Analytics 360.Trade-offs: Steep learning curve and uses cookies, which often requires consent banners.⁠Google +1\nBest for: General traffic tracking, marketing attribution, and tight integration with Google Ads and Search Console.\nPricing: Free standard plan; enterprise pricing available via Analytics 360.\nTrade-offs: Steep learning curve and uses cookies, which often requires consent banners.\nMatomoBest for: Full data ownership, compliance-heavy industries, and teams wanting a traditional GA-style interface.Pricing: Free if self-hosted; paid tiers available for cloud hosting.Trade-offs: Self-hosting requires ongoing server maintenance and technical setup.⁠Leadfeeder +2\nBest for: Full data ownership, compliance-heavy industries, and teams wanting a traditional GA-style interface.\nPricing: Free if self-hosted; paid tiers available for cloud hosting.\nTrade-offs: Self-hosting requires ongoing server maintenance and technical setup.\nAdobe AnalyticsBest for: Large enterprises needing custom multi-channel attribution and granular segmentation.Pricing: Custom enterprise quotes only.Trade-offs: Expensive and typically requires a dedicated analyst to manage.\nBest for: Large enterprises needing custom multi-channel attribution and granular segmentation.\nPricing: Custom enterprise quotes only.\nTrade-offs: Expensive and typically requires a dedicated analyst to manage.\nLightweight & Privacy-First Analytics\nPlausibleBest for: Simple, single-page dashboards without cookies or invasive user tracking.Pricing: Paid plans based on monthly pageviews (open-source self-hosting also available).Trade-offs: Lacks deep conversion funnels and complex user-journey reporting.⁠Leadfeeder +1\nBest for: Simple, single-page dashboards without cookies or invasive user tracking.\nPricing: Paid plans based on monthly pageviews (open-source self-hosting also available).\nTrade-offs: Lacks deep conversion funnels and complex user-journey reporting.\nFathom AnalyticsBest for: Fast-loading scripts, strict GDPR/CCPA compliance, and uptime monitoring.Pricing: Paid subscription scaled by monthly pageviews.Trade-offs: Fewer third-party marketing integrations compared to Google's ecosystem.\nBest for: Fast-loading scripts, strict GDPR/CCPA compliance, and uptime monitoring.\nPricing: Paid subscription scaled by monthly pageviews.\nTrade-offs: Fewer third-party marketing integrations compared to Google's ecosystem.\nCloudflare Web AnalyticsBest for: Basic, privacy-first traffic metrics and Core Web Vitals performance tracking at zero cost.Pricing: Free.Trade-offs: Very basic feature set; no custom event or e-commerce tracking.\nBest for: Basic, privacy-first traffic metrics and Core Web Vitals performance tracking at zero cost.\nPricing: Free.\nTrade-offs: Very basic feature set; no custom event or e-commerce tracking.\nProduct & Behavior Analytics\nPostHogBest for: SaaS apps and engineering teams wanting product analytics, session replays, and feature flags in one platform.Pricing: Generous free tier; usage-based pricing beyond free limits.Trade-offs: Overkill for simple content sites or blogs.⁠Leadfeeder +1\nBest for: SaaS apps and engineering teams wanting product analytics, session replays, and feature flags in one platform.\nPricing: Generous free tier; usage-based pricing beyond free limits.\nTrade-offs: Overkill for simple content sites or blogs.\nMixpanelBest for: Tracking specific user actions, retention cohorts, and product adoption funnels.Pricing: Free starter plan; paid tiers based on tracked events or monthly tracked users.Trade-offs: Focuses on user events rather than top-of-funnel marketing traffic.\nBest for: Tracking specific user actions, retention cohorts, and product adoption funnels.\nPricing: Free starter plan; paid tiers based on tracked events or monthly tracked users.\nTrade-offs: Focuses on user events rather than top-of-funnel marketing traffic.\nMicrosoft ClarityBest for: Visual UX debugging through heatmaps and session recordings alongside a standard analytics tool.Pricing: Completely free.Trade-offs: Not a standalone replacement for traffic source or SEO reporting.\nBest for: Visual UX debugging through heatmaps and session recordings alongside a standard analytics tool.\nPricing: Completely free.\nTrade-offs: Not a standalone replacement for traffic source or SEO reporting.\nQuick Comparison\nTool\nPrimary Strength\nFree Tier?\nCookie-Free Option?\nGoogle Analytics 4\nAd integration & overall traffic\nYes\nNo (uses first-party cookies)\nPlausible\nSimplicity & privacy compliance\nTrial only (unless self-hosted)\nYes\nPostHog\nAll-in-one SaaS & product data\nYes (high usage limits)\nYes (cookieless mode available)\nMatomo\nFull data ownership\nYes (self-hosted)\nYes\nMicrosoft Clarity\nHeatmaps & session replays\nYes\nConfigurable\nYou can review a broader breakdown of pricing models and hosting details in Leadfeeder's 2026 web analytics comparison.⁠Leadfeeder\nIf you tell me a bit more about your setup, I can recommend the single best fit:\nWebsite type (blog, e-commerce store, SaaS app, B2B lead gen)\nMonthly traffic volume\nTop priority (zero cost, strict privacy, ad attribution, or user behavior)",
+     "names": [
+      "is the default choice for most websites",
+      "Google Analytics 4",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Matomo",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Adobe Analytics",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Plausible",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Fathom Analytics",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Cloudflare Web Analytics",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "PostHog",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Mixpanel",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Microsoft Clarity",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:",
+      "Website type",
+      "Monthly traffic volume",
+      "Top priority"
+     ],
+     "sources": [
+      {
+       "url": "https://marketingplatform.google.com/about/analytics/",
+       "domain": "marketingplatform.google.com",
+       "title": "Analytics Tools & Solutions for Your Business - Google Marketing Platform"
+      },
+      {
+       "url": "https://www.leadfeeder.com/blog/marketing-analytics/website-analytics-tools/",
+       "domain": "leadfeeder.com",
+       "title": "12 Web Analytics Tools Compared: Free Plans, Prices (2026)"
+      },
+      {
+       "url": "https://technologychecker.io/blog/web-analytics-tools",
+       "domain": "technologychecker.io",
+       "title": "I Analyzed 10 Web Analytics Tools - Ranked by Our Usage Data"
+      }
+     ],
+     "shown": true,
+     "named": true,
+     "position": 2,
+     "order": [
+      "Google Analytics",
+      "Plausible",
+      "PostHog",
+      "Matomo",
+      "Microsoft Clarity"
+     ],
+     "own_site_cited": false
+    },
+    "aioverview": {
+     "error": null,
+     "text": "The best website analytics tools depend on what you're trying to measure—Google Analytics 4 is the most common all-around free default, while tools like Plausible, Mixpanel, Microsoft Clarity, and Matomo shine for specific jobs like privacy, product funnels, or heatmaps.⁠Leadfeeder +2\nAll-Around & Enterprise Traffic Analytics\nGoogle Analytics 4 (GA4): Free baseline tracking for sessions, traffic sources, landing pages, and conversions. Good starting point, though the interface can feel heavy. ⁠Leadfeeder +2\nAdobe Analytics : Heavyweight enterprise suite for large teams with complex cross-channel reporting needs. ⁠Parse.ly +1\nMatomo : Strong option if you want data ownership, privacy controls, or self-hosting/cloud alternatives to Google.\nLightweight & Privacy-Focused\nPlausible & Fathom Analytics : Clean, lightweight scripts that focus on core traffic, referrers, and top pages without overwhelming dashboards.\nCloudflare Web Analytics : Simple traffic monitoring if you already want a low-friction, lightweight setup.\nIndependent Analytics : Worth a look specifically if you're on WordPress and want built-in reporting without leaving your dashboard. ⁠Leadfeeder +1\nProduct & Event Analytics\nMixpanel & Amplitude: Built around user actions, funnels, retention, and product flows rather than just pageviews.\nPostHog : Popular for teams combining event tracking with product analytics workflows. ⁠Leadfeeder +1\nHeatmaps, Session Recordings & UX\nMicrosoft Clarity & Contentsquare (formerly Hotjar): Show where people click, scroll, and get stuck on individual pages. ⁠Leadfeeder +1\nSearch & B2B Complements\nGoogle Search Console & Semrush / Ahrefs : Not full on-site behavior trackers on their own, but essential alongside analytics for queries, impressions, rankings, and backlinks. ⁠Leadfeeder +2\nLeadfeeder : Useful for B2B sites that care more about which companies visited than anonymous pageview counts.\nFor a full side-by-side breakdown of categories and pricing considerations, see the Leadfeeder 12 Web Analytics Tools Compared guide.⁠Leadfeeder\nTo narrow this down to 1–2 picks, tell me your:\nSite type (blog, ecommerce, SaaS app, B2B lead gen)\nBudget (free only vs. paid)\nMain goal (SEO/traffic, conversions, privacy, UX recordings)",
+     "names": [
+      "Google Analytics 4"
+     ],
+     "sources": [
+      {
+       "url": "https://www.leadfeeder.com/blog/marketing-analytics/website-analytics-tools/",
+       "domain": "leadfeeder.com",
+       "title": "12 Web Analytics Tools Compared: Free Plans, Prices (2026)"
+      },
+      {
+       "url": "https://www.parse.ly/web-analytics-software-tools/",
+       "domain": "parse.ly",
+       "title": "9 Types of Web Analytics Tools—And How to Know Which Ones You Really Need | Parse.ly"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/RERRKcUaHQw",
+       "domain": "youtube.com",
+       "title": "3 Best Tools for Website Analytics"
+      }
+     ],
+     "shown": true,
+     "named": true,
+     "position": 2,
+     "order": [
+      "Google Analytics",
+      "Plausible",
+      "Mixpanel",
+      "Microsoft Clarity",
+      "Matomo",
+      "Adobe Analytics",
+      "Fathom Analytics",
+      "Cloudflare Web Analytics",
+      "Amplitude",
+      "PostHog",
+      "Hotjar",
+      "Google Search Console"
+     ],
+     "own_site_cited": false
+    }
+   }
+  },
+  {
+   "prompt": "What is the best website analytics tool for a small business?",
+   "sample": 0,
+   "answers": {
+    "chatgpt": {
+     "error": null,
+     "text": "For most small businesses, I recommend **Google Analytics 4 (GA4)**. It's free, powerful, and gives you the information you need to understand how customers find and interact with your website.\n\nHowever, the best choice depends on how much detail you need and how easy you want the software to be.\n\n## Top 5 website analytics tools for small businesses\n\n| Tool | Best for | Starting price |\n|---|---|---:|\n| **Google Analytics 4** | Overall website analytics | Free |\n| **Microsoft Clarity** | Heatmaps and visitor recordings | Free |\n| **Plausible** | Simple, easy-to-understand reports | $9/month |\n| **Matomo** | Data ownership and privacy | Free self-hosted |\n| **Fathom Analytics** | Simple privacy-friendly analytics | $15/month |\n\n*Prices are approximate entry-level prices and may change.*\n\n## My top 3 recommendations\n\n### 1. Google Analytics 4 – Best overall\nGoogle Analytics\n\nWhat you can track:\n- How many people visit your website.\n- Where visitors come from (Google, Facebook, Instagram, etc.).\n- Which pages receive the most traffic.\n- How long visitors engage with your website.\n- Which marketing campaigns generate leads.\n- Purchases, form submissions, and conversions.\n\n**Why I recommend it:** It's free and integrates with Google Ads and Google Search Console.\n\n### 2. Microsoft Clarity – Best for understanding visitors\nMicrosoft Clarity\n\nWhat makes it useful:\n- Heatmaps showing where visitors click.\n- Recordings of visitor sessions.\n- Identifies where visitors abandon pages.\n- Helps identify website usability problems.\n\n**Why I recommend it:** You can actually see how visitors interact with your website rather than just looking at numbers.\n\n### 3. Plausible – Best for simplicity\nPlausible Analytics\n\nFeatures:\n- Simple analytics dashboard.\n- Traffic sources.\n- Popular website pages.\n- Visitor trends.\n- Conversion tracking.\n- Cookie-free analytics.\n\n**Why I recommend it:** It's much easier to understand than Google Analytics.\n\n---\n\n## My recommended combination\n\nFor a small business, I'd start with:\n\n| Tool | Purpose | Cost |\n|---|---|---:|\n| Google Analytics 4 | Track website traffic and conversions | Free |\n| Microsoft Clarity | Understand visitor behavior | Free |\n| Google Search Console | Track Google search performance | Free |\n\nTogether, these three tools provide a comprehensive picture of your website performance without requiring a monthly software budget.\n\n## One question so I can narrow it down:\n\n**What type of small business do you have?**\n\n1. Service business (consulting, plumbing, construction, cleaning, etc.).\n2. E-commerce (selling products online).\n3. Professional services (law firm, accounting, marketing agency, etc.).\n4. Local business (restaurant, retail store, medical office, etc.).\n5. Other.\n\nI can recommend the best analytics platform and tracking setup to help you measure website traffic, generate more leads, and increase sales.",
+     "names": [
+      "Google Analytics 4 (GA4)",
+      "Google Analytics 4",
+      "Microsoft Clarity",
+      "Plausible",
+      "Matomo",
+      "Fathom Analytics",
+      "Why I recommend it:",
+      "Why I recommend it:",
+      "Why I recommend it:",
+      "What type of small business do you have?",
+      "Tool",
+      "---",
+      "Google Analytics 4",
+      "Microsoft Clarity",
+      "Plausible",
+      "Matomo",
+      "Fathom Analytics",
+      "Tool",
+      "---",
+      "Google Analytics 4",
+      "Microsoft Clarity",
+      "Google Search Console",
+      "Top 5 website analytics tools for small businesses",
+      "My top 3 recommendations",
+      "Google Analytics 4 – Best overall",
+      "Microsoft Clarity – Best for understanding visitors",
+      "Plausible – Best for simplicity",
+      "My recommended combination",
+      "One question so I can narrow it down:"
+     ],
+     "sources": [
+      {
+       "url": "https://www.itserva.com/blog/best-web-analytics-platform/",
+       "domain": "itserva.com",
+       "title": "8 Best Web Analytics Platform 2026 | itserva"
+      },
+      {
+       "url": "https://planene.com/guides/software/best-website-analytics-tools/",
+       "domain": "planene.com",
+       "title": "The 8 Best Website Analytics Tools in 2026, Compared"
+      },
+      {
+       "url": "https://www.hackceleration.com/labs/best/web-analytics-tools",
+       "domain": "hackceleration.com",
+       "title": "Best Web Analytics Tools 2026: 8 Platforms Compared, Pricing | Hack'celeration"
+      },
+      {
+       "url": "https://www.thecollaborativeorganization.com/blog/best-website-traffic-analytics-tools",
+       "domain": "thecollaborativeorganization.com",
+       "title": "10 Best Website Traffic Analytics Tools 2026 | The Collaborative Organization"
+      },
+      {
+       "url": "https://www.zigpoll.com/content/top-website-analytics-tools",
+       "domain": "zigpoll.com",
+       "title": "What Are the Top Website Analytics Tools?"
+      },
+      {
+       "url": "https://www.wplegible.com/blog/best-website-analytics-software/",
+       "domain": "wplegible.com",
+       "title": "Best Website Analytics Software in 2026: 7 Tools Compared"
+      },
+      {
+       "url": "https://www.bluenoseanalytics.com/blog/best-web-analytics-tools-for-small-business/",
+       "domain": "bluenoseanalytics.com",
+       "title": "Best Web Analytics Tools for Small Business: 7 Picks | Bluenose Analytics"
+      },
+      {
+       "url": "https://adziq.com/blog/best-website-analytics-software/",
+       "domain": "adziq.com",
+       "title": "Best Website Analytics Software in 2026 | Adziq"
+      },
+      {
+       "url": "https://savedelete.com/article/best-web-analytics-tools/",
+       "domain": "savedelete.com",
+       "title": "Best Web Analytics Tools 2026: GA4, Clarity, Plausible +7"
+      },
+      {
+       "url": "https://woofresh.com/website-analytics-tools/",
+       "domain": "woofresh.com",
+       "title": "Best website analytics tools of 2026: 9 compared"
+      },
+      {
+       "url": "https://rankite.com/blog/best-website-analytics-software",
+       "domain": "rankite.com",
+       "title": "Best Website Analytics Software in 2026: 10 Tools Compared"
+      },
+      {
+       "url": "https://serpastra.com/blog/best-website-analytics-software",
+       "domain": "serpastra.com",
+       "title": "9 Best Website Analytics Software in 2026"
+      },
+      {
+       "url": "https://analytics.google.com/",
+       "domain": "analytics.google.com",
+       "title": "Google Analytics"
+      },
+      {
+       "url": "https://clarity.microsoft.com/",
+       "domain": "clarity.microsoft.com",
+       "title": "Microsoft Clarity"
+      },
+      {
+       "url": "https://plausible.io/",
+       "domain": "plausible.io",
+       "title": "Plausible Analytics"
+      },
+      {
+       "url": "https://marketingplatform.google.com/about/analytics/",
+       "domain": "marketingplatform.google.com",
+       "title": "Analytics Tools & Solutions for Your Business - Google Analytics"
+      },
+      {
+       "url": "https://qualitynet.cms.gov/it-services/devsecops-cloud-services/matomo",
+       "domain": "qualitynet.cms.gov",
+       "title": "QualityNet Matomo"
+      },
+      {
+       "url": "https://www.cms.gov/tra/Data_Management/DM_0220_Business_Intelligence_Environment.htm",
+       "domain": "cms.gov",
+       "title": "BI and Analytics Environment"
+      },
+      {
+       "url": "https://www.techtarget.com/news/Google-Analytics/843015/",
+       "domain": "techtarget.com",
+       "title": "Google Analytics | TechTarget"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/pdf/#page=16",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/pdf/#page=6",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/pdf/#page=18",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/pdf/#page=19",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/pdf/#page=1",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/pdf/#page=3",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://www.mdpi.com/2076-3417/9/18/3840",
+       "domain": "mdpi.com",
+       "title": "Pattern-Based and Visual Analytics for Visitor Analysis on Websites"
+      }
+     ],
+     "shown": true,
+     "named": true,
+     "position": 3,
+     "order": [
+      "Google Analytics",
+      "Microsoft Clarity",
+      "Plausible",
+      "Matomo",
+      "Fathom Analytics",
+      "Google Search Console"
+     ],
+     "own_site_cited": true
+    },
+    "gemini": {
+     "error": null,
+     "text": "For most small businesses, the best choice comes down to three options depending on whether you prioritize **budget and deep marketing integration**, **simplicity and privacy**, or **visual user behavior**:\n\n* **Best Overall & Free:** **Google Analytics 4 (GA4)** — Best if you run Google Ads, rely heavily on SEO, or want comprehensive conversion tracking at zero cost.\n* **Best for Simplicity & Privacy:** **Plausible Analytics** — Best if you find GA4 overwhelming and want clean, one-page traffic stats without needing annoying cookie consent banners.\n* **Best for UX & Conversion Optimization:** **Microsoft Clarity** — Best if you want to see *why* visitors aren't converting using free heatmaps and session recordings.\n\n---\n\n### Top Website Analytics Tools Compared\n\n| Tool | Starting Price | Cookie Banner Required? | Learning Curve | Best Use Case |\n| :--- | :--- | :--- | :--- | :--- |\n| **Google Analytics 4** | **Free** | Yes | Steep | Tracking ad ROI, SEO traffic, and complex funnels |\n| **Plausible** | **$9/mo** (10k pageviews) | No | Very Low | Fast-loading sites and straightforward daily traffic checks |\n| **Fathom Analytics** | **$15/mo** (100k pageviews) | No | Very Low | Agencies or owners managing multiple small websites (up to 50 sites) |\n| **Microsoft Clarity** | **Free** (unlimited traffic) | Yes | Low | Watching session replays and heatmaps to fix broken page layouts |\n| **Matomo** | **Free** (self-hosted) / **€29/mo** (cloud) | Optional | Moderate | Full GA4-level features with 100% data ownership |\n\n---\n\n### How to Choose the Right Fit\n\n* **Choose Google Analytics 4 if:** You plan to run paid search/social campaigns or use Google Search Console. GA4 connects directly to Google Ads, tracks revenue across multi-step checkouts, and even separates referral traffic coming from AI assistants (like ChatGPT and Gemini). Expect to spend a few hours configuring events and custom reports.\n* **Choose Plausible (or Fathom) if:** You just want to know how many people visited, where they came from, and which pages performed best—all on a single screen. Their tracking scripts are tiny (under 2.5 KB vs. GA4's ~155 KB), which keeps your site fast, and because they do not use cookies or collect personal data, you avoid GDPR/CCPA cookie pop-ups.\n* **Pair GA4 or Plausible with Microsoft Clarity:** Because Clarity does not track traffic acquisition sources well on its own, small businesses often install it alongside a standard traffic tool. It shows where users click, scroll, and \"rage-click\" in frustration—completely free.",
+     "names": [
+      "budget and deep marketing integration",
+      "simplicity and privacy",
+      "visual user behavior",
+      "Best Overall & Free:",
+      "Google Analytics 4 (GA4)",
+      "Best for Simplicity & Privacy:",
+      "Plausible Analytics",
+      "Best for UX & Conversion Optimization:",
+      "Microsoft Clarity",
+      "Google Analytics 4",
+      "Free",
+      "Plausible",
+      "$9/mo",
+      "Fathom Analytics",
+      "$15/mo",
+      "Microsoft Clarity",
+      "Free",
+      "Matomo",
+      "Free",
+      "€29/mo",
+      "Choose Google Analytics 4 if:",
+      "Choose Plausible (or Fathom) if:",
+      "Pair GA4 or Plausible with Microsoft Clarity:",
+      "Tool",
+      ":---",
+      "Google Analytics 4",
+      "Plausible",
+      "Fathom Analytics",
+      "Microsoft Clarity",
+      "Matomo",
+      "Top Website Analytics Tools Compared",
+      "How to Choose the Right Fit"
+     ],
+     "sources": [
+      {
+       "url": "https://wpmailsmtp.com/best-web-analytics-tools/",
+       "domain": "wpmailsmtp.com",
+       "title": "10 Best Web Analytics Tools to Use in 2026 (Free & Paid)"
+      },
+      {
+       "url": "https://thecxlead.com/tools/best-website-analytics-tools/",
+       "domain": "thecxlead.com",
+       "title": "10 Best Website Analytics Tools for Visitor Stats in 2026"
+      },
+      {
+       "url": "https://www.quantummetric.com/blog/top-10-web-analytics-tools-for-2026",
+       "domain": "quantummetric.com",
+       "title": "Top 10 web analytics tools for 2026. - Quantum Metric"
+      },
+      {
+       "url": "https://openpanel.dev/articles/best-web-analytics-tools",
+       "domain": "openpanel.dev",
+       "title": "10 Best Web Analytics Tools in 2026 (Free and Paid) - OpenPanel.dev"
+      },
+      {
+       "url": "https://skyvia.com/blog/top-marketing-analytics-tools/",
+       "domain": "skyvia.com",
+       "title": "10 Best Marketing Analytics Tools in 2027, Sorted by Job - Skyvia"
+      },
+      {
+       "url": "https://plausible.io/",
+       "domain": "plausible.io",
+       "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics"
+      }
+     ],
+     "shown": true,
+     "named": true,
+     "position": 2,
+     "order": [
+      "Google Analytics",
+      "Plausible",
+      "Microsoft Clarity",
+      "Fathom Analytics",
+      "Matomo",
+      "Google Search Console"
+     ],
+     "own_site_cited": true
+    },
+    "aimode": {
+     "error": null,
+     "text": "For most small businesses, Google Analytics is the best default choice because it’s free, connects easily with Google Ads and Search Console, and covers traffic, conversions, and mobile performance in one place. That said, the right pick depends on how much setup you want to handle and what you’re actually trying to improve.⁠Google +2\nHow the main options stack up\nTool\nBest for\nTrade-off to watch\nGoogle Analytics\nTight budgets, paid search tracking, and tying site visits to Google marketing tools\nInterface and event setup can feel heavy if you just want quick answers\nBehavior / UX tools (e.g., Hotjar)\nSeeing why visitors drop off (clicks, scroll depth, friction) rather than just counts\nUsually better as a companion to traffic stats than a full replacement\nProduct analytics (e.g., Amplitude)\nWeb apps or SaaS teams tracking multi-step user journeys and retention\nOverkill for a simple brochure or local service site\nEnterprise suites (e.g., Google Analytics 360, Adobe Analytics)\nHigh-volume sites needing unsampled data and heavy cross-suite workflows\nCost and complexity rarely make sense for small teams\nA quick way to decide\nStart with one tool: Stack too many trackers and you’ll burn time reconciling numbers instead of fixing pages.\nAnchor on 4 questions: Which pages bring inquiries, where your best visitors come from, how mobile holds up, and what single change is worth testing next.\nAdd specialists only for bottlenecks: Pair your base analytics with SEO data (like Search Console) if organic search is a main growth lever, or UX recordings if forms aren't converting.\nTo narrow this down to a concrete setup, share:\nYour business type (local service, e-commerce, SaaS)\nMonthly traffic ballpark (rough estimate is fine)\nYour main goal (phone leads, purchases, signups)\nI can recommend a lean stack and the first few events or reports to track.",
+     "names": [
+      "Start with one tool:",
+      "Anchor on 4 questions:",
+      "Add specialists only for bottlenecks:",
+      "business type",
+      "Monthly traffic",
+      "main goal"
+     ],
+     "sources": [
+      {
+       "url": "https://marketingplatform.google.com/about/analytics/",
+       "domain": "marketingplatform.google.com",
+       "title": "Analytics Tools & Solutions for Your Business - Google Analytics"
+      },
+      {
+       "url": "https://www.webnode.com/blog/website-analytics-tools/",
+       "domain": "webnode.com",
+       "title": "Website & Digital Analytics Tools for Small Business - Webnode"
+      },
+      {
+       "url": "https://www.parse.ly/web-analytics-software-tools/",
+       "domain": "parse.ly",
+       "title": "9 Types of Web Analytics Tools—And How to Know Which Ones You Really Need | Parse.ly"
+      }
+     ],
+     "shown": true,
+     "named": false,
+     "position": null,
+     "order": [
+      "Google Analytics",
+      "Hotjar",
+      "Amplitude",
+      "Adobe Analytics"
+     ],
+     "own_site_cited": false
+    },
+    "aioverview": {
+     "error": null,
+     "text": "For most small businesses, Google Analytics (GA4) is the best default choice because it’s free, tracks cross-device customer journeys, and plugs directly into Google Ads and Google Search Console. If you don't want to manage a steep learning curve—or want stricter privacy controls—pairing or swapping it with a focused alternative usually works better.⁠Google +1\nTop options by small-business goal\nBest overall & budget-friendly: Google Analytics — Free core platform for traffic, event tracking, conversion measurement, and ad attribution across sites and apps.\nBest for privacy & ownership: — Strong fit if you want open-source/self-hosted or cloud analytics with tighter control over raw data and core KPIs like pageviews, bounce rates, and conversions.\nBest for UX & \"why did they leave?\": Hotjar or Crazy Egg — Useful alongside traffic counts when you need heatmaps, feedback, or surveys to diagnose friction on booking or checkout pages.\nBest for app/product-led growth: Mixpanel or Amplitude — Better suited if your \"website\" behaves like a web app and you care most about retention cohorts and user flows. ⁠Webnode +5\nWhat to actually track first\nSkip building dozens of dashboards on day one. Focus on the loop that ties traffic to revenue:\nAcquisition: Where visitors come from (search, referrals, ads).\nEngagement: Which pages hold attention and where people exit.\nOutcomes: Completed forms, bookings, calls, or purchases—plus conversion rate. ⁠Matomo +1\nTo narrow this down to one setup, share your:\nBusiness model (local service, e-commerce, SaaS/web app)\nMonthly traffic rough range\nPrivacy requirements (cookie banners, regional compliance)\nI can recommend a single tool or lean stack and the first 3–5 events to configure.",
+     "names": [
+      "Google Analytics (GA4)",
+      "Google Analytics",
+      "Hotjar or Crazy Egg",
+      "Mixpanel or Amplitude"
+     ],
+     "sources": [
+      {
+       "url": "https://marketingplatform.google.com/about/analytics/",
+       "domain": "marketingplatform.google.com",
+       "title": "Analytics Tools & Solutions for Your Business - Google Analytics"
+      },
+      {
+       "url": "https://www.webnode.com/blog/website-analytics-tools/",
+       "domain": "webnode.com",
+       "title": "Website & Digital Analytics Tools for Small Business - Webnode"
+      },
+      {
+       "url": "https://developers.google.com/analytics/devguides/collection/ga4/web",
+       "domain": "developers.google.com",
+       "title": "Google Analytics for websites"
+      }
+     ],
+     "shown": true,
+     "named": false,
+     "position": null,
+     "order": [
+      "Google Analytics",
+      "Google Search Console",
+      "Hotjar",
+      "Crazy Egg",
+      "Mixpanel",
+      "Amplitude",
+      "Matomo"
+     ],
+     "own_site_cited": false
+    }
+   }
+  },
+  {
+   "prompt": "Which website analytics tool do you recommend and why?",
+   "sample": 0,
+   "answers": {
+    "chatgpt": {
+     "error": null,
+     "text": "My top recommendation is **Google Analytics 4 (GA4)** for most websites. However, the best tool depends on whether your priority is tracking website traffic, understanding visitor behaviour, measuring conversions, or improving marketing performance.\n\nHere are my top five recommendations.\n\n## Top 5 Website Analytics Tools\n\n### 1. Google Analytics 4 — Best Overall\nOfficial website – Google Analytics\n\n**Why I recommend it:**\n- Free to use.\n- Tracks website traffic and visitor behaviour.\n- Shows where visitors come from.\n- Measures conversions and user engagement.\n- Integrates with Google Ads and Google Search Console.\n- Provides detailed reports and audience insights.\n\n**Best for:** Businesses, bloggers, e-commerce websites, and digital marketers.\n\n### 2. Microsoft Clarity — Best for Understanding Visitor Behaviour\nMicrosoft Clarity\n\n**Why I recommend it:**\n- Free heatmaps.\n- Session recordings.\n- Shows where visitors click.\n- Helps identify where visitors abandon a page.\n- Helps identify website usability problems.\n\n**Best for:** Understanding how visitors interact with your website.\n\n### 3. Hotjar — Best for User Experience\n\n**Why I recommend it:**\n- Visualises visitor interactions.\n- Provides feedback collection tools.\n- Helps identify usability issues.\n- Helps improve landing pages and conversion rates.\n\n**Best for:** UX designers, marketers, and businesses focused on conversion optimisation.\n\n### 4. Matomo — Best for Data Ownership\nOfficial website – Matomo\n\n**Why I recommend it:**\n- Open-source platform.\n- Offers self-hosting options.\n- Provides detailed visitor analytics.\n- Gives organisations greater control over their analytics data.\n\n**Best for:** Businesses prioritising privacy and data ownership.\n\n### 5. Plausible Analytics — Best for Simplicity\nOfficial website – Plausible\n\n**Why I recommend it:**\n- Simple dashboard.\n- Lightweight tracking script.\n- Privacy-focused analytics.\n- No cookies in its standard tracking approach.\n- Easy-to-understand traffic reports.\n\n**Best for:** Small businesses, blogs, and content websites.\n\n---\n\n## Quick Comparison\n\n| Tool | Pricing | Main Strength |\n|---|---|---|\n| Google Analytics 4 | Free | Comprehensive analytics |\n| Microsoft Clarity | Free | Heatmaps and recordings |\n| Hotjar | Paid options | User experience |\n| Matomo | Free self-hosted option | Data ownership |\n| Plausible | Paid | Privacy and simplicity |\n\n## My Final Recommendation\n\nIf I were setting up analytics for a website, I would choose:\n\n- **Google Analytics 4:** To measure traffic, acquisition, and conversions.\n- **Microsoft Clarity:** To understand visitor behaviour through heatmaps and session recordings.\n\nI particularly like this combination because the tools complement each other.\n\nGA4 tells you **what is happening** on your website.\n\nClarity helps you understand **why it is happening**.\n\nTogether, they provide a much better understanding of website performance.\n\n### One question:\nAre you looking for analytics for an **e-commerce website, business website, blog, or SaaS platform**?\n\nI can recommend the most suitable analytics setup based on your website type.",
+     "names": [
+      "Google Analytics 4 (GA4)",
+      "Why I recommend it:",
+      "Best for:",
+      "Why I recommend it:",
+      "Best for:",
+      "Why I recommend it:",
+      "Best for:",
+      "Why I recommend it:",
+      "Best for:",
+      "Why I recommend it:",
+      "Best for:",
+      "Google Analytics 4:",
+      "Microsoft Clarity:",
+      "what is happening",
+      "why it is happening",
+      "e-commerce website, business website, blog, or SaaS platform",
+      "Tool",
+      "---",
+      "Google Analytics 4",
+      "Microsoft Clarity",
+      "Hotjar",
+      "Matomo",
+      "Plausible",
+      "Top 5 Website Analytics Tools",
+      "Google Analytics 4 — Best Overall",
+      "Microsoft Clarity — Best for Understanding Visitor Behaviour",
+      "Hotjar — Best for User Experience",
+      "Matomo — Best for Data Ownership",
+      "Plausible Analytics — Best for Simplicity",
+      "Quick Comparison",
+      "My Final Recommendation",
+      "One question:"
+     ],
+     "sources": [
+      {
+       "url": "https://www.itserva.com/blog/best-web-analytics-platform/",
+       "domain": "itserva.com",
+       "title": "8 Best Web Analytics Platform 2026 | itserva"
+      },
+      {
+       "url": "https://www.zigpoll.com/content/top-website-analytics-tools",
+       "domain": "zigpoll.com",
+       "title": "What Are the Top Website Analytics Tools?"
+      },
+      {
+       "url": "https://www.hymetry.com/compare/google-analytics-vs-matomo-vs-plausible/",
+       "domain": "hymetry.com",
+       "title": "Google Analytics vs Matomo vs Plausible | Hymetry"
+      },
+      {
+       "url": "https://www.thecollaborativeorganization.com/blog/best-website-traffic-analytics-tools",
+       "domain": "thecollaborativeorganization.com",
+       "title": "10 Best Website Traffic Analytics Tools 2026 | The Collaborative Organization"
+      },
+      {
+       "url": "https://www.hackceleration.com/labs/best/web-analytics-tools",
+       "domain": "hackceleration.com",
+       "title": "Best Web Analytics Tools 2026: 8 Platforms Compared, Pricing | Hack'celeration"
+      },
+      {
+       "url": "https://serpastra.com/blog/best-website-analytics-software",
+       "domain": "serpastra.com",
+       "title": "9 Best Website Analytics Software in 2026"
+      },
+      {
+       "url": "https://flumeanalytics.com/web-analytics-tools/",
+       "domain": "flumeanalytics.com",
+       "title": "13 Best Web Analytics Tools: GA4 Alternatives (2026)"
+      },
+      {
+       "url": "https://www.wplegible.com/blog/best-website-analytics-software/",
+       "domain": "wplegible.com",
+       "title": "Best Website Analytics Software in 2026: 7 Tools Compared"
+      },
+      {
+       "url": "https://www.hertiv.com/blog/best-website-analytics-software",
+       "domain": "hertiv.com",
+       "title": "Best Website Analytics Software: 8 Tools to Compare | Hertiv blog"
+      },
+      {
+       "url": "https://rankite.com/blog/best-website-analytics-software",
+       "domain": "rankite.com",
+       "title": "Best Website Analytics Software in 2026: 10 Tools Compared"
+      },
+      {
+       "url": "https://analytics.google.com/",
+       "domain": "analytics.google.com",
+       "title": "Official website – Google Analytics"
+      },
+      {
+       "url": "https://clarity.microsoft.com/",
+       "domain": "clarity.microsoft.com",
+       "title": "Microsoft Clarity"
+      },
+      {
+       "url": "https://matomo.org/",
+       "domain": "matomo.org",
+       "title": "Official website – Matomo"
+      },
+      {
+       "url": "https://plausible.io/",
+       "domain": "plausible.io",
+       "title": "Official website – Plausible"
+      },
+      {
+       "url": "https://savedelete.com/article/best-web-analytics-tools/",
+       "domain": "savedelete.com",
+       "title": "Best Web Analytics Tools 2026: GA4, Clarity, Plausible +7"
+      },
+      {
+       "url": "https://planene.com/guides/software/best-website-analytics-tools/",
+       "domain": "planene.com",
+       "title": "The 8 Best Website Analytics Tools in 2026, Compared"
+      },
+      {
+       "url": "https://qualitynet.cms.gov/it-services/devsecops-cloud-services/matomo",
+       "domain": "qualitynet.cms.gov",
+       "title": "QualityNet Matomo"
+      },
+      {
+       "url": "https://www.cms.gov/files/document/national-provider-communication-standards.pdf#page=66",
+       "domain": "cms.gov",
+       "title": "National Provider Communcation Standards"
+      },
+      {
+       "url": "https://www.jmir.org/2022/4/e28291/",
+       "domain": "jmir.org",
+       "title": "Journal of Medical Internet Research - Methodological Guidelines for Systematic Assessments of Health Care Websites Using Web Analytics: Tutorial"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140287/",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Measuring user interactions with websites: A comparison of two industry standard analytics approaches using data of 86 websites"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4238075/pdf/#page=3",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Trends in access of plant biodiversity data revealed by Google Analytics — 3"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9055485/",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Methodological Guidelines for Systematic Assessments of Health Care Websites Using Web Analytics: Tutorial"
+      },
+      {
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13526448/pdf/#page=3",
+       "domain": "pmc.ncbi.nlm.nih.gov",
+       "title": "Evolving bioinformatics services – the journey of KPI metrics with Scorpion"
+      },
+      {
+       "url": "https://stacks.cdc.gov/view/cdc/252005/cdc_252005_DS1.pdf#page=12",
+       "domain": "stacks.cdc.gov",
+       "title": "Marketing and Recruitment for the National DPP: Website and Technology Engagement Job Aids"
+      },
+      {
+       "url": "https://www.mdpi.com/2076-3417/9/18/3840",
+       "domain": "mdpi.com",
+       "title": "Pattern-Based and Visual Analytics for Visitor Analysis on Websites"
+      },
+      {
+       "url": "https://www.techtarget.com/news/Google-Analytics/843015/",
+       "domain": "techtarget.com",
+       "title": "Google Analytics | TechTarget"
+      },
+      {
+       "url": "https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-59444-accepted.pdf#page=18",
+       "domain": "s3.ca-central-1.amazonaws.com",
+       "title": "Microsoft Word - Web Analytics Demystified - Measuring Visitor Engagement - FORMATTED"
+      },
+      {
+       "url": "https://www.verticalstudio.com/hs-fs/hub/74398/file-15425996-pdf/docs/web_analytics_demystified_and_nextstage_global_-_measuring_the_immeasurable_-_visitor_engagement.pdf.%5Baccessed#page=32",
+       "domain": "verticalstudio.com",
+       "title": "Microsoft Word - Web Analytics Demystified - Measuring Visitor Engagement - FORMATTED"
+      }
+     ],
+     "shown": true,
+     "named": true,
+     "position": 6,
+     "order": [
+      "Google Analytics",
+      "Google Search Console",
+      "Microsoft Clarity",
+      "Hotjar",
+      "Matomo",
+      "Plausible"
+     ],
+     "own_site_cited": true
+    },
+    "gemini": {
+     "error": null,
+     "text": "For most websites, blogs, and businesses, **Plausible Analytics** is the top recommendation. It hits the sweet spot between actionable insights, speed, and privacy without the steep learning curve of Google Analytics 4 (GA4).\n\nBecause \"best\" depends heavily on your site's goals and budget, the breakdown below highlights top options by use case:\n\n### 1. Best Overall (Simplicity & Privacy): **Plausible Analytics**\n* **Why it wins:** Plausible replaces bloated dashboards with a single, clean page showing your top traffic sources, landing pages, conversions, and scroll depth. Its tracking script is tiny (less than 1 KB), so it won't slow down your site's Core Web Vitals.\n* **The Privacy Bonus:** It is completely cookieless and collects no personal data, meaning you don't need an annoying GDPR/CCPA cookie consent banner.\n* **Pricing:** Starts at $9/month (30-day free trial; free if you self-host the open-source Community Edition).\n\n### 2. Best for Product & SaaS Apps: **PostHog**\n* **Why it wins:** If you run a web app rather than a content site, pageviews aren't enough. PostHog combines product analytics (funnels, retention, user cohorts) with session replays, heatmaps, feature flags, and A/B testing in one platform.\n* **Pricing:** Generous free tier (up to 1 million events and 5,000 session recordings per month).\n\n### 3. Best Free Traffic & Ad Tracking: **Google Analytics 4 (GA4)**\n* **Why it wins:** Despite its frustrating interface and heavy reliance on cookies, GA4 remains unmatched if you rely heavily on **Google Ads** or run a complex e-commerce store that requires deep attribution modeling.\n* **Pricing:** Free. *(Tip: Pair it with **Microsoft Clarity**—also completely free—to get visual heatmaps and session recordings).*\n\n### 4. Best for Full Data Ownership: **Matomo**\n* **Why it wins:** If you operate in a regulated industry (healthcare, finance, government) or simply want 100% control over your raw data, Matomo offers a feature set nearly identical to Google Analytics—including funnels, heatmaps, and cookieless tracking—while letting you host it on your own servers.\n* **Pricing:** Free if self-hosted; cloud hosting starts around €29/month.\n\n---\n\n### Quick Comparison\n\n| Tool | Best For | Cookie-Free? | Starting Price |\n| :--- | :--- | :--- | :--- |\n| **Plausible** | Content sites, blogs, general business | Yes | $9/mo |\n| **PostHog** | SaaS, web apps, user behavior | Optional (`cookieless_mode`) | Free (up to 1M events) |\n| **GA4** | Paid ad attribution & e-commerce | No | Free |\n| **Matomo** | Enterprises & strict compliance | Optional | Free (self-hosted) |\n| **Cloudflare Web Analytics** | Basic, zero-cost traffic counts | Yes | Free |",
+     "names": [
+      "Plausible Analytics",
+      "Plausible Analytics",
+      "Why it wins:",
+      "The Privacy Bonus:",
+      "Pricing:",
+      "PostHog",
+      "Why it wins:",
+      "Pricing:",
+      "Google Analytics 4 (GA4)",
+      "Why it wins:",
+      "Google Ads",
+      "Pricing:",
+      "Microsoft Clarity",
+      "Matomo",
+      "Why it wins:",
+      "Pricing:",
+      "Plausible",
+      "PostHog",
+      "GA4",
+      "Matomo",
+      "Cloudflare Web Analytics",
+      "Tool",
+      ":---",
+      "Plausible",
+      "PostHog",
+      "GA4",
+      "Matomo",
+      "Cloudflare Web Analytics",
+      "Best Overall (Simplicity & Privacy): **Plausible Analytics**",
+      "Best for Product & SaaS Apps: **PostHog**",
+      "Best for Full Data Ownership: **Matomo**",
+      "Quick Comparison"
+     ],
+     "sources": [
+      {
+       "url": "https://plausible.io/#:~:text=That's%20why%20we%20built%20Plausible%20Analytics%2C%20a,signups%20or%20sales%2C%20all%20on%20one%20page.",
+       "domain": "plausible.io",
+       "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics"
+      },
+      {
+       "url": "https://plausible.io/#:~:text=Plausible%20Analytics.%20Simple%2C%20privacy%2Dfriendly%20Google%20Analytics%20alternative.,source.%20The%20code%20is%20public%20and%20auditable.",
+       "domain": "plausible.io",
+       "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics"
+      },
+      {
+       "url": "https://plausible.io/#:~:text=See%20where%20your%20visitors%20come%20from%2C%20which,loads%20your%20site%20downloads%20135KB%20less%20JavaScript.",
+       "domain": "plausible.io",
+       "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics"
+      },
+      {
+       "url": "https://plausible.io/#:~:text=Less%20data%20transferred%20means%20less%20energy%20used,is%20not%20used%20for%20any%20other%20purposes.",
+       "domain": "plausible.io",
+       "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics"
+      },
+      {
+       "url": "https://www.leadfeeder.com/blog/marketing-analytics/website-analytics-tools/#:~:text=Community%20Edition%20free%20to%20self%2Dhost%20(AGPL%2D3.0)%20%7C,at%20the%20time%20of%20writing%20%7C%20Cloud%3B",
+       "domain": "leadfeeder.com",
+       "title": "12 Web Analytics Tools Compared: Free Plans, Prices (2026)"
+      },
+      {
+       "url": "https://www.leadfeeder.com/blog/marketing-analytics/website-analytics-tools/#:~:text=a%20cookieless_mode%20setting%20uses%20a%20server%2Dside%20hash,Sets%20first%2Dparty%20and%20third%2Dparty%20cookies%20by%20default%3B",
+       "domain": "leadfeeder.com",
+       "title": "12 Web Analytics Tools Compared: Free Plans, Prices (2026)"
+      },
+      {
+       "url": "https://www.leadfeeder.com/blog/marketing-analytics/website-analytics-tools/#:~:text=%22Europe%20only%22%20option%20uses%20Ireland%20and%20Paris,store%20some%20information%20about%20visitors%20between%20visits%22%3B",
+       "domain": "leadfeeder.com",
+       "title": "12 Web Analytics Tools Compared: Free Plans, Prices (2026)"
+      }
+     ],
+     "shown": true,
+     "named": true,
+     "position": 1,
+     "order": [
+      "Plausible",
+      "Google Analytics",
+      "PostHog",
+      "Microsoft Clarity",
+      "Matomo",
+      "Cloudflare Web Analytics"
+     ],
+     "own_site_cited": true
+    },
+    "aimode": {
+     "error": null,
+     "text": "I recommend Plausible Analytics for most content sites and marketing pages because it provides clean, instant insights without slowing down your site or requiring annoying cookie banners.⁠Plausible Analytics +1\nHowever, if you are building a web app or SaaS product, I would choose PostHog because it bundles web traffic with product analytics, heatmaps, and session replays under one roof.⁠Growth Method +1\nTop Recommendations by Use Case\nBest for: Blogs, content websites, and privacy-focused marketing sites.\nWhy it wins: Features a tiny script (~2.5KB) that won't hurt page speed, an intuitive single-page dashboard, and cookieless tracking that avoids GDPR/CCPA consent banners.\nTrade-off: Paid only (starts around $9/month) and lacks deep user-journey tracking or native ad-network attribution.\nBest for: SaaS products, web apps, and B2B teams.\nWhy it wins: Combines standard traffic metrics with event autocapture, session replays, heatmaps, and A/B testing on a generous free tier.\nTrade-off: Heavier to set up than basic traffic trackers, and usage-based pricing can scale quickly if you track high event volumes.\nBest for: Paid ad campaigns and teams already inside the Google ecosystem.\nWhy it wins: Completely free with unmatched integration into Google Ads, Google Search Console, and BigQuery.\nTrade-off: Steep learning curve, a cluttered interface, and heavy reliance on cookies that require consent management.\nBest for: Understanding user behavior and UX bottlenecks on a zero-dollar budget.\nWhy it wins: Forever free with unlimited heatmaps and session recordings so you can watch how real visitors interact with your pages.\nTrade-off: Not a standalone traffic or acquisition tool—it works best paired alongside Plausible or GA4.\nSide-by-Side Comparison\nTool\nStarting Price\nCookie Banner Needed?\nPrimary Strength\nPlausible\n~$9/month\nNo\nSimplicity, speed, and privacy\nPostHog\nFree tier (usage-based)\nOptional (cookieless mode available)\nAll-in-one product & web suite\nGoogle Analytics 4\nFree\nYes\nAd attribution & SEO integration\nMicrosoft Clarity\nFree\nYes\nFree heatmaps & session replays\nIf you tell me:\nType of site (blog, e-commerce store, SaaS app, portfolio)\nMonthly traffic volume\nTop priority (privacy compliance, Google Ads tracking, or UX heatmaps)\nI can narrow this down to a single setup for your exact stack.",
+     "names": [
+      "Plausible Analytics",
+      "PostHog",
+      "Best for:",
+      "Why it wins:",
+      "Trade-off:",
+      "Best for:",
+      "Why it wins:",
+      "Trade-off:",
+      "Best for:",
+      "Why it wins:",
+      "Trade-off:",
+      "Best for:",
+      "Why it wins:",
+      "Trade-off:",
+      "Type of site",
+      "Monthly traffic volume",
+      "Top priority"
+     ],
+     "sources": [
+      {
+       "url": "https://www.youtube.com/watch?v=5rw665A3mHE&t=270",
+       "domain": "youtube.com",
+       "title": "11 Best Digital Analytics Tools (Full Demo & Comparison)"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=G4uAehqQ4M8",
+       "domain": "youtube.com",
+       "title": "Top 4 free analytics tools for no code apps & websites ..."
+      },
+      {
+       "url": "https://marketingplatform.google.com/about/analytics/",
+       "domain": "marketingplatform.google.com",
+       "title": "Analytics Tools & Solutions for Your Business - Google Analytics"
+      }
+     ],
+     "shown": true,
+     "named": true,
+     "position": 1,
+     "order": [
+      "Plausible",
+      "PostHog",
+      "Google Search Console",
+      "Google Analytics",
+      "Microsoft Clarity"
+     ],
+     "own_site_cited": false
+    },
+    "aioverview": {
+     "error": null,
+     "text": "Google Analytics 4 (GA4) is the best default recommendation for most websites because it's free, covers cross-device and cross-app journeys, and connects directly to Google's ad and search stack via the Google Analytics Overview.⁠Google\nDepending on what matters most to the site, a few alternatives usually beat it in specific lanes:\nBest all-around / marketing ROI: GA4 — Strongest fit if you run Google Ads, want attribution across sites and apps, or need broad lifecycle reporting at zero software cost.\nBest for privacy & ownership: Matomo (or lightweight privacy-first tools like Plausible, Fathom, or Umami) — Better if strict data governance, self-hosting, or simpler consent setups matter more than deep Google integrations. ⁠Parse.ly +2\nBest for product & funnel depth: Amplitude, Mixpanel, or PostHog — Better once the main question shifts from \"where did traffic come from?\" to retention cohorts and in-app feature paths.\nBest for UX & visual diagnosis: Hotjar or Crazy Egg — Useful alongside a traffic tracker when you need heatmaps, recordings, or on-page surveys to see why pages aren't converting.\nBest for search visibility (not a full replacement): Google Search Console (and optionally Semrush or Ahrefs) — Essential for organic clicks, impressions, and keyword positions, which traffic trackers alone don't capture well.\nCompare active adoption and privacy-focused trade-offs in the Web Analytics Tools Comparison.\nTo narrow this down to a single pick and setup, share:\nSite type (content blog, ecommerce, SaaS, local business)\nPrimary goal (paid ads ROI, SEO growth, product retention, strict privacy)\nTraffic & engineering comfort (low-maintenance plugin vs. custom events)",
+     "names": [
+      "Google Analytics 4 (GA4)",
+      "GA4",
+      "Amplitude, Mixpanel, or PostHog",
+      "Hotjar or Crazy Egg",
+      "Google Search Console (and optionally Semrush or Ahrefs)"
+     ],
+     "sources": [
+      {
+       "url": "https://marketingplatform.google.com/about/analytics/",
+       "domain": "marketingplatform.google.com",
+       "title": "Analytics Tools & Solutions for Your Business - Google Analytics"
+      },
+      {
+       "url": "https://technologychecker.io/blog/web-analytics-tools",
+       "domain": "technologychecker.io",
+       "title": "I Analyzed 10 Web Analytics Tools"
+      },
+      {
+       "url": "https://www.parse.ly/web-analytics-software-tools/",
+       "domain": "parse.ly",
+       "title": "9 Types of Web Analytics Tools—And How to Know Which Ones You Really Need | Parse.ly"
+      }
+     ],
+     "shown": true,
+     "named": true,
+     "position": 3,
+     "order": [
+      "Google Analytics",
+      "Matomo",
+      "Plausible",
+      "Amplitude",
+      "Mixpanel",
+      "PostHog",
+      "Hotjar",
+      "Crazy Egg",
+      "Google Search Console"
+     ],
+     "own_site_cited": false
+    }
+   }
+  }
+ ],
+ "google": [
+  [
+   "What is the best website analytics tool?",
+   null,
+   8
+  ],
+  [
+   "What is the best website analytics tool for a small business?",
+   null,
+   8
+  ],
+  [
+   "Which website analytics tool do you recommend and why?",
+   null,
+   9
+  ]
+ ]
+}

@@ -1,0 +1,453 @@
+{
+ "textBlocks": [
+  {
+   "type": "paragraph",
+   "snippet": "If you want a reliable, free starting point, Google Analytics 4 is the default choice for most websites due to its deep integration with ad platforms and comprehensive traffic reporting. However, if you prioritize data privacy, lightweight performance, or deep user-behavior tracking, specialized tools often perform better.⁠Leadfeeder",
+   "snippetHighlightedWords": [
+    "is the default choice for most websites"
+   ],
+   "referenceIndexes": [
+    1
+   ],
+   "links": [
+    {
+     "anchor": "Google Analytics 4",
+     "url": "https://developers.google.com/analytics"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "snippet": "All-Round Web Analytics"
+  },
+  {
+   "type": "list",
+   "list": [
+    {
+     "snippet": "Google Analytics 4Best for: General traffic tracking, marketing attribution, and tight integration with Google Ads and Search Console.Pricing: Free standard plan; enterprise pricing available via Analytics 360.Trade-offs: Steep learning curve and uses cookies, which often requires consent banners.⁠Google +1",
+     "snippetHighlightedWords": [
+      "Google Analytics 4",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:"
+     ],
+     "links": [
+      {
+       "anchor": "Google Ads",
+       "url": "https://ads.google.com/ups/routing?subid=xs-ip-aimode&source=208"
+      }
+     ],
+     "list": [
+      {
+       "snippet": "Best for: General traffic tracking, marketing attribution, and tight integration with Google Ads and Search Console.",
+       "snippetHighlightedWords": [
+        "Best for:"
+       ],
+       "links": [
+        {
+         "anchor": "Google Ads",
+         "url": "https://ads.google.com/ups/routing?subid=xs-ip-aimode&source=208"
+        }
+       ]
+      },
+      {
+       "snippet": "Pricing: Free standard plan; enterprise pricing available via Analytics 360.",
+       "snippetHighlightedWords": [
+        "Pricing:"
+       ]
+      },
+      {
+       "snippet": "Trade-offs: Steep learning curve and uses cookies, which often requires consent banners.",
+       "snippetHighlightedWords": [
+        "Trade-offs:"
+       ]
+      }
+     ],
+     "referenceIndexes": [
+      0
+     ]
+    },
+    {
+     "snippet": "MatomoBest for: Full data ownership, compliance-heavy industries, and teams wanting a traditional GA-style interface.Pricing: Free if self-hosted; paid tiers available for cloud hosting.Trade-offs: Self-hosting requires ongoing server maintenance and technical setup.⁠Leadfeeder +2",
+     "snippetHighlightedWords": [
+      "Matomo",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:"
+     ],
+     "list": [
+      {
+       "snippet": "Best for: Full data ownership, compliance-heavy industries, and teams wanting a traditional GA-style interface.",
+       "snippetHighlightedWords": [
+        "Best for:"
+       ]
+      },
+      {
+       "snippet": "Pricing: Free if self-hosted; paid tiers available for cloud hosting.",
+       "snippetHighlightedWords": [
+        "Pricing:"
+       ]
+      },
+      {
+       "snippet": "Trade-offs: Self-hosting requires ongoing server maintenance and technical setup.",
+       "snippetHighlightedWords": [
+        "Trade-offs:"
+       ]
+      }
+     ],
+     "referenceIndexes": [
+      1
+     ]
+    },
+    {
+     "snippet": "Adobe AnalyticsBest for: Large enterprises needing custom multi-channel attribution and granular segmentation.Pricing: Custom enterprise quotes only.Trade-offs: Expensive and typically requires a dedicated analyst to manage.",
+     "snippetHighlightedWords": [
+      "Adobe Analytics",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:"
+     ],
+     "list": [
+      {
+       "snippet": "Best for: Large enterprises needing custom multi-channel attribution and granular segmentation.",
+       "snippetHighlightedWords": [
+        "Best for:"
+       ]
+      },
+      {
+       "snippet": "Pricing: Custom enterprise quotes only.",
+       "snippetHighlightedWords": [
+        "Pricing:"
+       ]
+      },
+      {
+       "snippet": "Trade-offs: Expensive and typically requires a dedicated analyst to manage.",
+       "snippetHighlightedWords": [
+        "Trade-offs:"
+       ]
+      }
+     ],
+     "referenceIndexes": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "snippet": "Lightweight & Privacy-First Analytics"
+  },
+  {
+   "type": "list",
+   "list": [
+    {
+     "snippet": "PlausibleBest for: Simple, single-page dashboards without cookies or invasive user tracking.Pricing: Paid plans based on monthly pageviews (open-source self-hosting also available).Trade-offs: Lacks deep conversion funnels and complex user-journey reporting.⁠Leadfeeder +1",
+     "snippetHighlightedWords": [
+      "Plausible",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:"
+     ],
+     "list": [
+      {
+       "snippet": "Best for: Simple, single-page dashboards without cookies or invasive user tracking.",
+       "snippetHighlightedWords": [
+        "Best for:"
+       ]
+      },
+      {
+       "snippet": "Pricing: Paid plans based on monthly pageviews (open-source self-hosting also available).",
+       "snippetHighlightedWords": [
+        "Pricing:"
+       ]
+      },
+      {
+       "snippet": "Trade-offs: Lacks deep conversion funnels and complex user-journey reporting.",
+       "snippetHighlightedWords": [
+        "Trade-offs:"
+       ]
+      }
+     ],
+     "referenceIndexes": [
+      2
+     ]
+    },
+    {
+     "snippet": "Fathom AnalyticsBest for: Fast-loading scripts, strict GDPR/CCPA compliance, and uptime monitoring.Pricing: Paid subscription scaled by monthly pageviews.Trade-offs: Fewer third-party marketing integrations compared to Google's ecosystem.",
+     "snippetHighlightedWords": [
+      "Fathom Analytics",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:"
+     ],
+     "list": [
+      {
+       "snippet": "Best for: Fast-loading scripts, strict GDPR/CCPA compliance, and uptime monitoring.",
+       "snippetHighlightedWords": [
+        "Best for:"
+       ]
+      },
+      {
+       "snippet": "Pricing: Paid subscription scaled by monthly pageviews.",
+       "snippetHighlightedWords": [
+        "Pricing:"
+       ]
+      },
+      {
+       "snippet": "Trade-offs: Fewer third-party marketing integrations compared to Google's ecosystem.",
+       "snippetHighlightedWords": [
+        "Trade-offs:"
+       ]
+      }
+     ],
+     "referenceIndexes": [
+      1
+     ]
+    },
+    {
+     "snippet": "Cloudflare Web AnalyticsBest for: Basic, privacy-first traffic metrics and Core Web Vitals performance tracking at zero cost.Pricing: Free.Trade-offs: Very basic feature set; no custom event or e-commerce tracking.",
+     "snippetHighlightedWords": [
+      "Cloudflare Web Analytics",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:"
+     ],
+     "list": [
+      {
+       "snippet": "Best for: Basic, privacy-first traffic metrics and Core Web Vitals performance tracking at zero cost.",
+       "snippetHighlightedWords": [
+        "Best for:"
+       ]
+      },
+      {
+       "snippet": "Pricing: Free.",
+       "snippetHighlightedWords": [
+        "Pricing:"
+       ]
+      },
+      {
+       "snippet": "Trade-offs: Very basic feature set; no custom event or e-commerce tracking.",
+       "snippetHighlightedWords": [
+        "Trade-offs:"
+       ]
+      }
+     ],
+     "referenceIndexes": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "snippet": "Product & Behavior Analytics"
+  },
+  {
+   "type": "list",
+   "list": [
+    {
+     "snippet": "PostHogBest for: SaaS apps and engineering teams wanting product analytics, session replays, and feature flags in one platform.Pricing: Generous free tier; usage-based pricing beyond free limits.Trade-offs: Overkill for simple content sites or blogs.⁠Leadfeeder +1",
+     "snippetHighlightedWords": [
+      "PostHog",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:"
+     ],
+     "list": [
+      {
+       "snippet": "Best for: SaaS apps and engineering teams wanting product analytics, session replays, and feature flags in one platform.",
+       "snippetHighlightedWords": [
+        "Best for:"
+       ]
+      },
+      {
+       "snippet": "Pricing: Generous free tier; usage-based pricing beyond free limits.",
+       "snippetHighlightedWords": [
+        "Pricing:"
+       ]
+      },
+      {
+       "snippet": "Trade-offs: Overkill for simple content sites or blogs.",
+       "snippetHighlightedWords": [
+        "Trade-offs:"
+       ]
+      }
+     ],
+     "referenceIndexes": [
+      1,
+      2
+     ]
+    },
+    {
+     "snippet": "MixpanelBest for: Tracking specific user actions, retention cohorts, and product adoption funnels.Pricing: Free starter plan; paid tiers based on tracked events or monthly tracked users.Trade-offs: Focuses on user events rather than top-of-funnel marketing traffic.",
+     "snippetHighlightedWords": [
+      "Mixpanel",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:"
+     ],
+     "list": [
+      {
+       "snippet": "Best for: Tracking specific user actions, retention cohorts, and product adoption funnels.",
+       "snippetHighlightedWords": [
+        "Best for:"
+       ]
+      },
+      {
+       "snippet": "Pricing: Free starter plan; paid tiers based on tracked events or monthly tracked users.",
+       "snippetHighlightedWords": [
+        "Pricing:"
+       ]
+      },
+      {
+       "snippet": "Trade-offs: Focuses on user events rather than top-of-funnel marketing traffic.",
+       "snippetHighlightedWords": [
+        "Trade-offs:"
+       ]
+      }
+     ],
+     "referenceIndexes": [
+      1
+     ]
+    },
+    {
+     "snippet": "Microsoft ClarityBest for: Visual UX debugging through heatmaps and session recordings alongside a standard analytics tool.Pricing: Completely free.Trade-offs: Not a standalone replacement for traffic source or SEO reporting.",
+     "snippetHighlightedWords": [
+      "Microsoft Clarity",
+      "Best for:",
+      "Pricing:",
+      "Trade-offs:"
+     ],
+     "list": [
+      {
+       "snippet": "Best for: Visual UX debugging through heatmaps and session recordings alongside a standard analytics tool.",
+       "snippetHighlightedWords": [
+        "Best for:"
+       ]
+      },
+      {
+       "snippet": "Pricing: Completely free.",
+       "snippetHighlightedWords": [
+        "Pricing:"
+       ]
+      },
+      {
+       "snippet": "Trade-offs: Not a standalone replacement for traffic source or SEO reporting.",
+       "snippetHighlightedWords": [
+        "Trade-offs:"
+       ]
+      }
+     ],
+     "referenceIndexes": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "snippet": "Quick Comparison"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Tool",
+     "Primary Strength",
+     "Free Tier?",
+     "Cookie-Free Option?"
+    ],
+    [
+     "Google Analytics 4",
+     "Ad integration & overall traffic",
+     "Yes",
+     "No (uses first-party cookies)"
+    ],
+    [
+     "Plausible",
+     "Simplicity & privacy compliance",
+     "Trial only (unless self-hosted)",
+     "Yes"
+    ],
+    [
+     "PostHog",
+     "All-in-one SaaS & product data",
+     "Yes (high usage limits)",
+     "Yes (cookieless mode available)"
+    ],
+    [
+     "Matomo",
+     "Full data ownership",
+     "Yes (self-hosted)",
+     "Yes"
+    ],
+    [
+     "Microsoft Clarity",
+     "Heatmaps & session replays",
+     "Yes",
+     "Configurable"
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "snippet": "You can review a broader breakdown of pricing models and hosting details in Leadfeeder's 2026 web analytics comparison.⁠Leadfeeder",
+   "referenceIndexes": [
+    1
+   ],
+   "links": [
+    {
+     "anchor": "Leadfeeder's 2026 web analytics comparison",
+     "url": "https://www.leadfeeder.com/blog/marketing-analytics/website-analytics-tools/"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "snippet": "If you tell me a bit more about your setup, I can recommend the single best fit:"
+  },
+  {
+   "type": "list",
+   "list": [
+    {
+     "snippet": "Website type (blog, e-commerce store, SaaS app, B2B lead gen)",
+     "snippetHighlightedWords": [
+      "Website type"
+     ]
+    },
+    {
+     "snippet": "Monthly traffic volume",
+     "snippetHighlightedWords": [
+      "Monthly traffic volume"
+     ]
+    },
+    {
+     "snippet": "Top priority (zero cost, strict privacy, ad attribution, or user behavior)",
+     "snippetHighlightedWords": [
+      "Top priority"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "index": 0,
+   "title": "Analytics Tools & Solutions for Your Business - Google Marketing Platform",
+   "link": "https://marketingplatform.google.com/about/analytics/",
+   "source": "Google"
+  },
+  {
+   "index": 1,
+   "title": "12 Web Analytics Tools Compared: Free Plans, Prices (2026)",
+   "link": "https://www.leadfeeder.com/blog/marketing-analytics/website-analytics-tools/",
+   "source": "Leadfeeder"
+  },
+  {
+   "index": 2,
+   "title": "I Analyzed 10 Web Analytics Tools - Ranked by Our Usage Data",
+   "link": "https://technologychecker.io/blog/web-analytics-tools",
+   "source": "TechnologyChecker.io"
+  }
+ ]
+}
