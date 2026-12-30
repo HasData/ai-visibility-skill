@@ -130,7 +130,7 @@ Live answers need a HasData API key. The free plan gives **1,000 credits a month
 
 So the free plan covers six to eight full checks a month, or a weekly check with room for the rest.
 
-1. Sign up at [app.hasdata.com](https://app.hasdata.com) and copy your API key.
+1. Sign up at [app.hasdata.com](https://app.hasdata.com/sign-up) and copy your API key.
 2. Put it in your shell, not in a file inside the repo: `export HASDATA_API_KEY="your-key"`.
 3. Ask your agent: `/ai-visibility <your brand>`.
 

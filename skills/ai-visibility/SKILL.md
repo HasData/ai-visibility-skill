@@ -36,7 +36,7 @@ Use `python3` (on Windows, `python`).
    - `--country gb --language en` changes the market for Google AI Mode, AI Overview and Gemini's language
      (default `us`, `en`). ChatGPT takes no country, only the question.
    - `--demo` replays real recorded answers with no key and no credits.
-3. If the engine says `HASDATA_API_KEY` is not set, tell the user to get a key at https://app.hasdata.com
+3. If the engine says `HASDATA_API_KEY` is not set, tell the user to get a key at https://app.hasdata.com/sign-up
    (free plan: 1,000 credits a month, no card) and set it in their shell, and offer `--demo` meanwhile.
    Never ask for the key in the chat, never print it, never write it to a file.
 4. Show the output as printed (see "Presenting results"), then offer the next step the output points to.
